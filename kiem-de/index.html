@@ -13,7 +13,7 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 12px;text-wrap:bal
 a{color:var(--vio)}button,select,textarea{font:inherit}button{min-height:48px;padding:10px 22px;border:0;border-radius:8px;font-weight:600;cursor:pointer}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style><meta property="og:image" content="https://chauhuynh17071994.github.io/co-may-ai-giao-vien/kiem-de/anh.png"></head><body>
+</style><meta property="og:image" content="https://chauhuynh17071994.github.io/co-may-ai-giao-vien/kiem-de/anh.png"></head><body data-trang="kiem-de">
 <style>
 .top{background:var(--field);color:#fff}.top p{color:#e8defe}.top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
 .vo{color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:16px 16px;border-radius:6px;padding:20px 20px 20px 44px;position:relative;box-shadow:10px 12px 0 #0003}
@@ -38,7 +38,7 @@ textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color
 <label for="lop">Lớp<select id="lop"><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option selected>12</option></select></label>
 <label class="full" for="ct">Cấu trúc đề<select id="ct"><option>Theo Công văn 7991 (có tự luận)</option><option>Giống đề tốt nghiệp THPT</option><option>Theo ma trận riêng của trường, tôi gửi kèm</option><option>Đề ngắn, không cần kiểm cấu trúc</option></select></label>
 <label class="full" for="pv">Phạm vi kiến thức<input id="pv" placeholder="ví dụ: ứng dụng đạo hàm, vectơ trong không gian"></label></div>
-<button id="go">Chép câu lệnh kiểm đề</button><button type="button" id="thu">Chưa có đề? Chép kèm đề mẫu có gài 7 lỗi</button><p id="msg" role="status">Chép xong, dán vào AI rồi đính kèm file đề.</p></form></div></header>
+<button id="go">Chép câu lệnh kiểm đề</button><button type="button" id="thu">Chưa có đề? Chép kèm đề mẫu có gài 7 lỗi</button><p id="msg" role="status">Chép xong, dán vào AI rồi đính kèm file đề.</p><a href="#gop-y">Kiểm xong rồi? Góp ý, mất 1 phút</a></form></div></header>
 <style>.b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:0;margin:0;list-style:none}.b li{border-top:3px solid var(--vio);padding-top:12px}.b b{display:block;font-size:19px}@media(max-width:700px){.b{grid-template-columns:minmax(0,1fr);gap:18px}}</style>
 <section class="band"><div class="in"><h2>Ba bước</h2><ol class="b">
 <li><b>Chép câu lệnh</b>Ghi phạm vi càng rõ, AI bắt câu ngoài phạm vi càng đúng.</li>
@@ -52,11 +52,12 @@ textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color
 <dt>Tích phân nằm trong đề chỉ ôn đạo hàm và vectơ</dt><dd>Ngoài phạm vi</dd>
 <dt>Phần tự luận ghi 3 điểm, các câu cộng lại 2,5 điểm</dt><dd>Sai điểm</dd></dl></div></section>
 <style>.gy label{margin-bottom:14px}.gy button{background:var(--vio);color:var(--bg)}.gy .hai{max-width:900px}</style>
-<section class="band gy"><div class="in"><h2>Thầy cô góp ý giúp, mất 1 phút</h2><p>Điền rồi bấm chép, dán vào Zalo gửi lại cho người đã gửi link này. Trang không tự gửi đi đâu.</p><div class="hai">
+<section class="band gy" id="gop-y"><div class="in"><h2>Thầy cô góp ý giúp, mất 1 phút</h2><p>Điền ô nào cũng được rồi bấm gửi. Đừng ghi tên trường hay tên học sinh. Đề của thầy cô không đi qua trang này; trang chỉ đếm lượt bấm nút bằng một mã ngẫu nhiên.</p><div class="hai">
 <label for="g1">Nó bắt đúng mấy lỗi, báo nhầm mấy lỗi?<input id="g1"></label><label for="g2">Lỗi nào nó bỏ sót?<input id="g2"></label>
 <label for="g3">Đang mất bao lâu để soát một đề?<input id="g3"></label><label for="g4">Nếu tốt, thầy cô trả bao nhiêu một học kì?<input id="g4" placeholder="0đ cũng được, xin nói thật"></label>
-<label class="full" for="g5">Điều gì khiến thầy cô không dùng lại?<input id="g5"></label></div><button type="button" id="gop">Chép góp ý</button> <span id="m3" role="status"></span></div></section>
-<footer class="band top"><div class="in" style="display:block"><h2>Lưu ý</h2><p>Đây là bản thử, không phải công cụ của Bộ Giáo dục và Đào tạo. Trường có ma trận riêng thì theo ma trận của trường. Cập nhật 30/12/2026.</p><p style="margin:0">Giáo viên tiểu học: <a style="color:#fff" href="../">viết nhận xét học bạ</a>. Góp ý ở kênh <a style="color:#fff" href="https://www.youtube.com/@comay.aigiaovien">Cô Mây – AI cho giáo viên</a>.</p></div></footer>
+<label class="full" for="g5">Điều gì khiến thầy cô không dùng lại?<input id="g5"></label></div><button type="button" id="gop">Gửi góp ý</button> <span id="m3" role="status"></span></div></section>
+<footer class="band top"><div class="in" style="display:block"><h2>Lưu ý</h2><p>Đây là bản thử, không phải công cụ của Bộ Giáo dục và Đào tạo. Trường có ma trận riêng thì theo ma trận của trường. Cập nhật 30/12/2026.</p><p style="margin:0">Giáo viên tiểu học: <a style="color:#fff" href="../">viết nhận xét học bạ</a>. Kênh <a style="color:#fff" href="https://www.youtube.com/@comay.aigiaovien">Cô Mây – AI cho giáo viên</a>.</p></div></footer>
+<script src="../gop-y.js"></script>
 <script type="text/plain" id="src">---
 name: kiem-de
 description: Kiểm một đề kiểm tra đã soạn trước khi nộp tổ hoặc in: giải lại từng câu, tìm đáp án sai, câu có hai đáp án, câu ngoài phạm vi, sai điểm, lệch ma trận. Dùng khi giáo viên Việt Nam nhờ rà, soát, kiểm, phản biện đề kiểm tra THCS, THPT, dù đề do người hay AI soạn.
@@ -172,9 +173,9 @@ Câu 10 (1,0 điểm). Tìm m để hàm số y = x^3 - 3mx^2 + 3x đồng biế
 </script>
 <script>{
 const $=i=>document.getElementById(i),body=$('src').textContent.trim().split('---\n').slice(2).join('---\n').trim();
-const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textContent=ok}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const y=document.execCommand('copy');a.remove();m.textContent=y?ok:'Trình duyệt chặn chép tự động. Thầy cô mở trang bằng Chrome rồi thử lại.'}};
+const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textContent=ok}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const y=document.execCommand('copy');a.remove();if(y)m.textContent=ok;else CM.hienChu(t,m)}};
 const dau='Hãy làm đúng theo hướng dẫn dưới đây để kiểm đề của tôi.\n\n'+body+'\n\n---\n\n';
-$('f').onsubmit=e=>{e.preventDefault();copy(dau+'THÔNG TIN ĐỀ\nMôn '+$('mon').value+', lớp '+$('lop').value+'\nCấu trúc: '+$('ct').value+'\nPhạm vi: '+($('pv').value.trim()||'chưa nêu, bỏ qua bước kiểm phạm vi')+'\n\nĐề và đáp án tôi đính kèm hoặc dán bên dưới. Nếu chưa thấy đề, hãy nhắc tôi gửi.\n',$('msg'),'Đã chép. Dán vào AI rồi đính kèm file đề.')};
-$('thu').onclick=()=>copy(dau+$('de').textContent.trim(),$('msg'),'Đã chép kèm đề mẫu. Dán vào AI rồi đếm xem nó bắt được mấy lỗi.');
-$('gop').onclick=()=>copy('GÓP Ý KIỂM ĐỀ\n'+[['Đúng / nhầm','g1'],['Bỏ sót','g2'],['Thời gian soát một đề','g3'],['Giá sẽ trả','g4'],['Vì sao không dùng lại','g5']].map(([a,b])=>a+': '+($(b).value.trim()||'chưa ghi')).join('\n'),$('m3'),'Đã chép, dán vào Zalo.');
+$('f').onsubmit=e=>{e.preventDefault();copy(dau+'THÔNG TIN ĐỀ\nMôn '+$('mon').value+', lớp '+$('lop').value+'\nCấu trúc: '+$('ct').value+'\nPhạm vi: '+($('pv').value.trim()||'chưa nêu, bỏ qua bước kiểm phạm vi')+'\n\nĐề và đáp án tôi đính kèm hoặc dán bên dưới. Nếu chưa thấy đề, hãy nhắc tôi gửi.\n',$('msg'),'Đã chép. Dán vào AI rồi đính kèm file đề.');CM.gui('chép câu lệnh')};
+$('thu').onclick=()=>{CM.gui('chép đề mẫu');copy(dau+$('de').textContent.trim(),$('msg'),'Đã chép kèm đề mẫu. Dán vào AI rồi đếm xem nó bắt được mấy lỗi.')};
+CM.noiGopY($('gop'),$('m3'),()=>[['Đúng / nhầm','g1'],['Bỏ sót','g2'],['Thời gian soát một đề','g3'],['Giá sẽ trả','g4'],['Vì sao không dùng lại','g5']].filter(([,b])=>$(b).value.trim()).map(([a,b])=>a+': '+$(b).value.trim()).join('\n'));
 }</script></body></html>
