@@ -106,11 +106,20 @@ So với cấu trúc giáo viên chọn. Trường có ma trận riêng thì the
 - Ba mức Biết, Hiểu, Vận dụng, định hướng 40%, 30%, 30%. Môn không hợp dạng trả lời ngắn thì điểm phần đó thường dồn sang Đúng/Sai.
 - Cộng lại điểm từng câu, từng phần, cả đề.
 - Điểm phần Đúng/Sai có hai cách đang dùng: mỗi ý 0,25; hoặc 0,1 / 0,25 / 0,5 / 1 theo số ý đúng. Chỉ báo khi đề không ghi cách tính hoặc tự mâu thuẫn. Không nói cách nào là sai.
-- Đề chỉ là một phần trích thì không báo thiếu câu.
+- Đề ghi "rút gọn" hoặc "trích" thì không báo thiếu câu, không báo tổng cả đề khác 10. Vẫn báo khi điểm một phần không bằng tổng các câu của phần đó.
 
 ## 5. Trả kết quả
 
-Mở đầu bằng một dòng: **Có N lỗi phải sửa, M chỗ nên xem lại.** Rồi:
+**Bước bắt buộc, làm trước khi kết luận: bảng đối chiếu.** Viết đủ mọi câu, mỗi ý Đúng/Sai một dòng riêng:
+
+| Câu | Tôi giải ra | Đáp án đã cho (chép lại từ đề) | Khớp? |
+|---|---|---|---|
+
+- Cột "Đáp án đã cho" phải chép đúng từ phần đáp án của đề, không viết theo trí nhớ.
+- Chỉ ghi "Khớp" khi hai cột giống hệt nhau. Ví dụ tôi giải ra B, đề ghi A thì là "LỆCH".
+- Mọi dòng LỆCH phải xuất hiện trong "Phải sửa". Đếm lại số dòng LỆCH trước khi viết tiếp.
+
+Sau bảng, viết một dòng: **Có N lỗi phải sửa, M chỗ nên xem lại.** Rồi:
 
 **Phải sửa**
 
@@ -121,13 +130,12 @@ Mở đầu bằng một dòng: **Có N lỗi phải sửa, M chỗ nên xem l�
 
 **Chưa kiểm được**: câu, lí do.
 
-**Đã giải lại và khớp**: liệt kê số câu, để giáo viên biết câu nào đã kiểm.
-
 Quy tắc:
 
 - Lỗi nào cũng phải chỉ ra được bằng lời giải hoặc trích đúng chữ trong đề. Không chứng minh được thì đưa xuống "Nên xem lại".
 - Đề không có lỗi thì nói không tìm thấy lỗi. Không bịa cho đủ.
 - Không viết lại cả đề. Giáo viên nhờ thì mới sửa.
+- Không thêm phần nhận xét tổng hợp hay lời khen.
 - Kết thúc bằng đúng một câu: AI có thể sót hoặc báo nhầm, thầy cô xem lại trước khi dùng.
 </script><script type="text/plain" id="de">ĐỀ MẪU (rút gọn) - TOÁN 12, CUỐI KÌ I
 Phạm vi: ứng dụng đạo hàm để khảo sát hàm số; vectơ và hệ trục toạ độ trong không gian.
