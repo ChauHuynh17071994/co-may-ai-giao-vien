@@ -13,7 +13,7 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 12px;text-wrap:bal
 a{color:var(--vio)}button,select,textarea{font:inherit}button{min-height:48px;padding:10px 22px;border:0;border-radius:8px;font-weight:600;cursor:pointer}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style></head><body data-trang="nhan-xet">
 <style>
 .top{background:var(--field);color:#fff}.top p{color:#e8defe}.top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
 .vo{color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:16px 16px;border-radius:6px;padding:20px 20px 20px 44px;position:relative;box-shadow:10px 12px 0 #0003}
@@ -30,7 +30,7 @@ textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color
 </style>
 <header class="band top"><div class="in"><div><h1>Viết nhận xét học bạ, mỗi em một lời riêng</h1>
 <p>Thầy cô gạch vài ý, AI viết nháp theo Thông tư 27. Đã chạy thử trên ChatGPT và Gemini bản miễn phí. Không mất tiền, không cần cài gì.</p>
-<p><b>Đừng ghi tên học sinh.</b> Chỉ dùng mã HS01, HS02. Trang này không lưu và không gửi đi những gì thầy cô gõ.</p></div>
+<p><b>Đừng ghi tên học sinh.</b> Chỉ dùng mã HS01, HS02. Danh sách lớp không bị gửi đi đâu. Trang chỉ đếm lượt bấm nút bằng một mã ngẫu nhiên.</p></div>
 <form class="vo" id="f"><div class="pick">
 <label for="lop">Lớp<select id="lop"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
 <label for="ki">Thời điểm<select id="ki"><option>giữa kì I</option><option selected>cuối kì I</option><option>giữa kì II</option><option>cuối năm</option></select></label>
@@ -43,7 +43,7 @@ textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color
 <label class="r" for="ds">Mỗi em một dòng: mã | mức | vài ý<textarea id="ds" rows="6" spellcheck="false">HS01 | Hoàn thành tốt | tính nhanh, hay giúp bạn, trình bày chưa gọn
 HS02 | Hoàn thành | cộng có nhớ còn nhầm, chăm phát biểu
 HS03 | Chưa hoàn thành | đọc viết được số, chưa so sánh được số</textarea></label>
-<button id="go">Chép câu lệnh</button><p id="msg" role="status">Ba dòng trên là ví dụ, thầy cô xoá đi và gõ lớp mình.</p></form></div></header>
+<button id="go">Chép câu lệnh</button><p id="msg" role="status">Ba dòng trên là ví dụ, thầy cô xoá đi và gõ lớp mình.</p><a href="#gop-y">Gặp khó chỗ nào? Góp ý, mất 1 phút</a></form></div></header>
 <style>.b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:0;margin:0;list-style:none}.b li{border-top:3px solid var(--vio);padding-top:12px}.b b{display:block;font-size:19px}@media(max-width:700px){.b{grid-template-columns:minmax(0,1fr);gap:18px}}</style>
 <section class="band"><div class="in"><h2>Ba bước, khoảng vài phút cho một lớp</h2><ol class="b">
 <li><b>Nói hoặc gõ, rồi bấm chép</b>Càng cụ thể càng hay. Em nào để trống, AI sẽ hỏi lại chứ không viết đại.</li>
@@ -58,7 +58,11 @@ HS03 | Chưa hoàn thành | đọc viết được số, chưa so sánh được
 <section class="band cai"><div class="in"><h2>Dùng nhiều lần: cài thành skill</h2><p>Cài một lần, sau đó chỉ cần gửi danh sách lớp. Chép nội dung dưới đây, lưu thành file tên <b>SKILL.md</b>, rồi tải lên mục Skills của AI đang dùng. Tên nút có thể khác nhau tuỳ gói và tuỳ thời điểm.</p>
 <button id="sk" type="button">Chép nội dung SKILL.md</button> <a href="nhan-xet-hoc-ba.zip" download>Tải bản ZIP</a> <span id="m2" role="status"></span><pre id="xem" tabindex="0"></pre></div></section>
 <style>.gn{background:var(--soft)}</style><section class="band gn"><div class="in"><h2>Dùng giọng nói</h2><p>Bấm nút, cho phép dùng micro, rồi đọc mức và vài ý. Nói “em tiếp theo” để sang em kế. Chạy trên Chrome và Safari; nếu trình duyệt không hỗ trợ, thầy cô bấm hình micro trên bàn phím điện thoại.</p><p style="margin:0">Trình duyệt chuyển lời nói thành chữ và có thể gửi âm thanh tới Google hoặc Apple để xử lý. <b>Vì vậy đừng đọc tên học sinh.</b> AI cũng có thể nghe nhầm, thầy cô xem lại chữ trước khi chép.</p></div></section>
-<footer class="band top"><div class="in" style="display:block"><h2>Lưu ý khi dùng</h2><p>AI có thể viết sai. Đây là bản nháp, không phải tài liệu của Bộ Giáo dục và Đào tạo. Căn cứ: Thông tư 27/2020 và Thông tư 89/2026 sửa đổi, cập nhật 30/12/2026. Trường có hướng dẫn riêng thì theo hướng dẫn của trường.</p><p style="margin:0">Góp ý ở kênh <a style="color:#fff" href="https://www.youtube.com/@comay.aigiaovien">Cô Mây – AI cho giáo viên</a>. Giáo viên THCS, THPT: <a style="color:#fff" href="kiem-de/">kiểm đề trước khi nộp</a>.</p></div></footer>
+<style>.gy label{margin-bottom:14px}.gy input{font:inherit;width:100%;margin-top:4px;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio);border-radius:6px;padding:9px;font-weight:400}.gy form,.gy .o{max-width:720px}.gy button{background:var(--vio);color:var(--bg)}</style>
+<section class="band gy" id="gop-y"><div class="in"><h2>Góp ý, mất 1 phút</h2><p>Cô Mây đọc từng góp ý và sửa chỗ khó nhất trước. Đừng ghi tên học sinh.</p><div class="o">
+<label for="g1">Chỗ nào khó dùng hoặc AI viết chưa ổn?<textarea id="g1" rows="3"></textarea></label><label for="g2">Thầy cô muốn AI giúp thêm việc gì?<input id="g2"></label><label for="g3">Thầy cô dạy lớp mấy, môn gì? (không bắt buộc)<input id="g3"></label></div><button type="button" id="gop">Gửi góp ý</button> <span id="m3" role="status"></span></div></section>
+<footer class="band top"><div class="in" style="display:block"><h2>Lưu ý khi dùng</h2><p>AI có thể viết sai. Đây là bản nháp, không phải tài liệu của Bộ Giáo dục và Đào tạo. Căn cứ: Thông tư 27/2020 và Thông tư 89/2026 sửa đổi, cập nhật 30/12/2026. Trường có hướng dẫn riêng thì theo hướng dẫn của trường.</p><p style="margin:0">Kênh <a style="color:#fff" href="https://www.youtube.com/@comay.aigiaovien">Cô Mây – AI cho giáo viên</a>. Giáo viên THCS, THPT: <a style="color:#fff" href="kiem-de/">kiểm đề trước khi nộp</a>.</p></div></footer>
+<script src="gop-y.js"></script>
 <script type="text/plain" id="src">---
 name: nhan-xet-hoc-ba
 description: Viết nháp nhận xét học bạ, sổ theo dõi cho học sinh tiểu học Việt Nam theo Thông tư 27/2020 (sửa đổi bởi Thông tư 89/2026). Dùng khi giáo viên nhờ viết, sửa hoặc rà lời nhận xét môn học, phẩm chất, năng lực cho một em hoặc cả lớp, giữa kì, cuối kì, cuối năm.
@@ -178,12 +182,13 @@ Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm.
 <script>{
 const $=i=>document.getElementById(i),src=$('src').textContent.trim(),body=src.split('---\n').slice(2).join('---\n').trim();
 $('xem').textContent=src;
-const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textContent=ok}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const y=document.execCommand('copy');a.remove();m.textContent=y?ok:'Trình duyệt chặn chép tự động. Thầy cô mở trang bằng Chrome rồi thử lại.'}};
+const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textContent=ok}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const y=document.execCommand('copy');a.remove();if(y)m.textContent=ok;else CM.hienChu(t,m)}};
 $('f').onsubmit=e=>{e.preventDefault();const r=$('ds').value.split('\n').map(x=>x.trim()).filter(Boolean),bad=r.filter(x=>!/^HS\s?\d+\s*\|/i.test(x));
 if(!r.length){$('msg').textContent='Chưa có học sinh nào.';return}
 if(bad.length){$('msg').textContent='Dòng "'+bad[0].slice(0,28)+'…" chưa bắt đầu bằng mã như HS01 |. Thầy cô sửa lại, không ghi tên học sinh.';return}
-copy('Hãy làm đúng theo hướng dẫn dưới đây, rồi viết ngay cho dữ liệu ở cuối.\n\n'+body+'\n\n---\n\nDỮ LIỆU\nLớp '+$('lop').value+', '+$('ki').value+', '+$('mon').value+'\n'+r.join('\n'),$('msg'),'Đã chép cho '+r.length+' em. Giờ dán vào ChatGPT, Gemini hoặc Claude.')};
-$('sk').onclick=()=>copy(src,$('m2'),'Đã chép.');
+copy('Hãy làm đúng theo hướng dẫn dưới đây, rồi viết ngay cho dữ liệu ở cuối.\n\n'+body+'\n\n---\n\nDỮ LIỆU\nLớp '+$('lop').value+', '+$('ki').value+', '+$('mon').value+'\n'+r.join('\n'),$('msg'),'Đã chép cho '+r.length+' em. Giờ dán vào ChatGPT, Gemini hoặc Claude.');CM.gui(mau?'chép thử ví dụ':'chép câu lệnh')};
+$('sk').onclick=()=>{copy(src,$('m2'),'Đã chép.');CM.gui('chép skill')};document.querySelector('a[download]').addEventListener('click',()=>CM.gui('tải skill'));
+CM.noiGopY($('gop'),$('m3'),()=>[['Khó nhất','g1'],['Muốn thêm','g2'],['Dạy','g3']].filter(([,b])=>$(b).value.trim()).map(([a,b])=>a+': '+$(b).value.trim()).join('\n'));
 // Tách lời nói thành mức và ý. mode: 'mon' hoặc 'pc'
 function tachLoi(t,mode){
   let s=' '+t.replace(/\s+/g,' ').trim()+' ',m='';
