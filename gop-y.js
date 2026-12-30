@@ -1,6 +1,6 @@
 // Gửi góp ý và đếm lượt dùng về Google Form của Cô Mây. Không bao giờ gửi danh sách lớp, đề hay câu lệnh.
 // form rỗng = chưa nối, mọi hàm trả về false. o = mã entry.* của 4 câu hỏi trong form.
-const CM = { form: '', o: { loai: '', trang: '', may: '', noiDung: '' } };
+const CM = { form: '1FAIpQLSf-UrKn113oWOg1laQzLhzmo_N6ur5iiFdSsyGaKn5i67riqA', o: { loai: 'entry.1747838682', trang: 'entry.1929145031', may: 'entry.969949538', noiDung: 'entry.1216580775' } };
 CM.may = () => { // mã ngẫu nhiên, chỉ để đếm số người, không gắn với danh tính
   try {
     let m = localStorage.getItem('cm-may');
