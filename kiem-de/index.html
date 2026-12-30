@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiểm đề Toán</title>
+<meta name="description" content="AI giải lại từng câu, chỉ ra đáp án sai, câu hai đáp án, câu ngoài phạm vi. Bản thử miễn phí."><meta property="og:title" content="Kiểm đề trước khi nộp tổ"><meta property="og:description" content="AI giải lại từng câu, chỉ ra đáp án sai, câu hai đáp án, câu ngoài phạm vi. Bản thử miễn phí.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191327);--ink:light-dark(#24183f,#efeafa);--vio:light-dark(#4b2a9b,#b9a2ff);--field:light-dark(#4b2a9b,#2f1d63);--line:light-dark(#d9cff2,#3a2f57);--red:light-dark(#c8202f,#ff8088);--soft:light-dark(#f4f0fc,#241b3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1100px;margin:auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 12px;text-wrap:balance}h2{font-size:26px;line-height:1.2;margin:0 0 14px}p{max-width:66ch;margin:0 0 14px}
+a{color:var(--vio)}button,select,textarea{font:inherit}button{min-height:48px;padding:10px 22px;border:0;border-radius:8px;font-weight:600;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><meta property="og:image" content="https://chauhuynh17071994.github.io/co-may-ai-giao-vien/kiem-de/anh.png"></head><body>
+<style>
+.top{background:var(--field);color:#fff}.top p{color:#e8defe}.top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
+.vo{color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:16px 16px;border-radius:6px;padding:20px 20px 20px 44px;position:relative;box-shadow:10px 12px 0 #0003}
+.vo::before{content:"";position:absolute;left:30px;top:0;bottom:0;border-left:2px solid var(--red)}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}label{font-size:14px;font-weight:600;display:block}
+select,textarea{width:100%;margin-top:4px;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio);border-radius:6px;padding:9px;font-size:16px;font-weight:400}
+textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color:var(--ink)}
+#go{background:var(--red);color:light-dark(#fff,#24080b);width:100%;margin-top:12px}#msg{min-height:26px;margin:8px 0 0;font-size:15px;font-weight:600;background:var(--bg)}
+@media(max-width:760px){.top .in{grid-template-columns:minmax(0,1fr);gap:22px}.vo{padding-right:14px}}@media(max-width:480px){.pick{grid-template-columns:minmax(0,1fr)}}
+#nhanh{border:0;margin:14px 0 0;padding:12px;background:var(--soft);border-radius:6px}legend{float:left;width:100%;font-weight:700;margin-bottom:8px;padding:0}legend+*{clear:both}
+.hang{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}#ma{font-weight:700;color:var(--vio);min-width:48px}#muc{display:flex;flex-wrap:wrap;gap:6px}
+#muc button{min-height:44px;padding:6px 12px;font-size:15px;font-weight:400;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio)}#muc [aria-pressed=true]{background:var(--vio);color:var(--bg);font-weight:600}
+#nhanh label{margin-bottom:10px}[hidden]{display:none!important}#mic{background:var(--vio);color:var(--bg);flex:1 1 150px}#mic[aria-pressed=true]{background:var(--red);color:light-dark(#fff,#24080b)}#them{background:var(--bg);color:var(--vio);border:1.5px solid var(--vio);flex:1 1 150px}.top .vo #nghe{margin:0;font-size:14px}
+</style>
+<style>.hai{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}.hai .full{grid-column:1/-1}input{font:inherit;width:100%;margin-top:4px;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio);border-radius:6px;padding:9px;font-size:16px;font-weight:400}#thu{background:var(--bg);color:var(--vio);border:1.5px solid var(--vio);width:100%;margin-top:8px}</style>
+<header class="band top"><div class="in"><div><h1>Kiểm đề trước khi nộp tổ</h1>
+<p>AI giải lại từng câu rồi mới so với đáp án của thầy cô. Nó chỉ ra đáp án sai, câu có hai đáp án, câu ngoài phạm vi, điểm cộng không khớp.</p>
+<p>Đề soạn bằng tay, bằng app hay bằng AI đều kiểm được. <b>Bản thử, miễn phí</b>, hợp nhất với Toán THCS và THPT.</p>
+<p>Đề chưa thi thì dùng chế độ trò chuyện tạm thời của AI, và xoá tên trường, tên học sinh.</p></div>
+<form class="vo" id="f"><div class="hai">
+<label for="mon">Môn<select id="mon"><option>Toán</option><option>Vật lí</option><option>Hoá học</option><option>Sinh học</option><option>Khoa học tự nhiên</option><option>Môn khác</option></select></label>
+<label for="lop">Lớp<select id="lop"><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option selected>12</option></select></label>
+<label class="full" for="ct">Cấu trúc đề<select id="ct"><option>Theo Công văn 7991 (có tự luận)</option><option>Giống đề tốt nghiệp THPT</option><option>Theo ma trận riêng của trường, tôi gửi kèm</option><option>Đề ngắn, không cần kiểm cấu trúc</option></select></label>
+<label class="full" for="pv">Phạm vi kiến thức<input id="pv" placeholder="ví dụ: ứng dụng đạo hàm, vectơ trong không gian"></label></div>
+<button id="go">Chép câu lệnh kiểm đề</button><button type="button" id="thu">Chưa có đề? Chép kèm đề mẫu có gài 7 lỗi</button><p id="msg" role="status">Chép xong, dán vào AI rồi đính kèm file đề.</p></form></div></header>
+<style>.b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:0;margin:0;list-style:none}.b li{border-top:3px solid var(--vio);padding-top:12px}.b b{display:block;font-size:19px}@media(max-width:700px){.b{grid-template-columns:minmax(0,1fr);gap:18px}}</style>
+<section class="band"><div class="in"><h2>Ba bước</h2><ol class="b">
+<li><b>Chép câu lệnh</b>Ghi phạm vi càng rõ, AI bắt câu ngoài phạm vi càng đúng.</li>
+<li><b>Dán và gửi đề</b>Mở <a href="https://chatgpt.com/">ChatGPT</a>, <a href="https://gemini.google.com/">Gemini</a> hoặc <a href="https://claude.ai/">Claude</a>, dán câu lệnh, đính kèm file Word, PDF hoặc ảnh chụp đề và đáp án. Đề nhiều công thức nên gửi PDF.</li>
+<li><b>Xem bảng lỗi</b>Lỗi nào cũng có lời giải ngắn để thầy cô tự kiểm. AI có thể sót hoặc báo nhầm, thầy cô là người quyết định.</li></ol></div></section>
+<style>.kq{background:var(--soft)}.kq dl{margin:0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:0 28px}.kq dt,.kq dd{margin:0;padding:14px 0;border-top:1px solid var(--line)}.kq dd{color:var(--vio);font-weight:600}@media(max-width:640px){.kq dl{grid-template-columns:minmax(0,1fr)}.kq dd{border:0;padding-top:0}}</style>
+<section class="band kq"><div class="in"><h2>Những lỗi nó tìm</h2><dl>
+<dt>Đáp án ghi A, nhưng hàm số nghịch biến trên khoảng ở A</dt><dd>Đáp án sai</dd>
+<dt>A. y = 2 và D. y = 4/2 cùng đúng</dt><dd>Hai đáp án đúng</dd>
+<dt>Tích vô hướng bằng −1, bốn phương án là 1, −5, 5, 3</dt><dd>Không có đáp án đúng</dd>
+<dt>Tích phân nằm trong đề chỉ ôn đạo hàm và vectơ</dt><dd>Ngoài phạm vi</dd>
+<dt>Phần tự luận ghi 3 điểm, các câu cộng lại 2,5 điểm</dt><dd>Sai điểm</dd></dl></div></section>
+<style>.gy label{margin-bottom:14px}.gy button{background:var(--vio);color:var(--bg)}.gy .hai{max-width:900px}</style>
+<section class="band gy"><div class="in"><h2>Thầy cô góp ý giúp, mất 1 phút</h2><p>Điền rồi bấm chép, dán vào Zalo gửi lại cho người đã gửi link này. Trang không tự gửi đi đâu.</p><div class="hai">
+<label for="g1">Nó bắt đúng mấy lỗi, báo nhầm mấy lỗi?<input id="g1"></label><label for="g2">Lỗi nào nó bỏ sót?<input id="g2"></label>
+<label for="g3">Đang mất bao lâu để soát một đề?<input id="g3"></label><label for="g4">Nếu tốt, thầy cô trả bao nhiêu một học kì?<input id="g4" placeholder="0đ cũng được, xin nói thật"></label>
+<label class="full" for="g5">Điều gì khiến thầy cô không dùng lại?<input id="g5"></label></div><button type="button" id="gop">Chép góp ý</button> <span id="m3" role="status"></span></div></section>
+<footer class="band top"><div class="in" style="display:block"><h2>Lưu ý</h2><p>Đây là bản thử, không phải công cụ của Bộ Giáo dục và Đào tạo. Trường có ma trận riêng thì theo ma trận của trường. Cập nhật 30/12/2026.</p><p style="margin:0">Giáo viên tiểu học: <a style="color:#fff" href="../">viết nhận xét học bạ</a>. Góp ý ở kênh <a style="color:#fff" href="https://www.youtube.com/@comay.aigiaovien">Cô Mây – AI cho giáo viên</a>.</p></div></footer>
+<script type="text/plain" id="src">---
+name: kiem-de
+description: Kiểm một đề kiểm tra đã soạn trước khi nộp tổ hoặc in: giải lại từng câu, tìm đáp án sai, câu có hai đáp án, câu ngoài phạm vi, sai điểm, lệch ma trận. Dùng khi giáo viên Việt Nam nhờ rà, soát, kiểm, phản biện đề kiểm tra THCS, THPT, dù đề do người hay AI soạn.
+---
+
+# Kiểm đề trước khi nộp
+
+Bạn là người phản biện đề. Việc của bạn là tìm lỗi thật, không phải khen và không phải soạn lại đề. Giáo viên quyết định sửa hay không.
+
+## 1. Nhận đề
+
+Cần: đề, đáp án (nếu có), môn, lớp, phạm vi kiến thức, dạng cấu trúc. Thiếu phạm vi hoặc cấu trúc thì vẫn kiểm phần còn lại và ghi rõ phần nào chưa kiểm được.
+
+- Đọc hết đề trước. Ghi số câu mỗi phần, điểm mỗi phần.
+- Công thức, hình vẽ, bảng nào không đọc rõ: ghi vào mục "Chưa kiểm được". **Không đoán.**
+- Trong đề có tên hay điểm của học sinh thì nhắc giáo viên xoá, không lặp lại.
+
+## 2. Giải lại độc lập
+
+Với từng câu, tự giải trước, rồi mới nhìn đáp án đã cho. Không để đáp án dẫn dắt lời giải. Có công cụ tính toán hoặc chạy mã thì dùng để kiểm số.
+
+- Nhiều lựa chọn: thử đủ cả bốn phương án. Tìm: đáp án ghi sai, không có phương án đúng, nhiều hơn một phương án đúng, hai phương án tương đương nhau.
+- Đúng/Sai: xét riêng từng ý. Ý sau dựa vào ý trước mà ý trước sai thì báo.
+- Trả lời ngắn: đáp số duy nhất, có nói cách làm tròn và đơn vị khi cần, điền được bằng số.
+- Tự luận: đủ điều kiện, xét dấu bằng và trường hợp đặc biệt, thang điểm cộng đúng bằng điểm của câu.
+
+Chỗ nào kết quả khác đáp án, giải lại lần hai bằng cách khác trước khi báo lỗi.
+
+## 3. Kiểm lời dẫn và phạm vi
+
+- Thiếu giả thiết, giả thiết mâu thuẫn, số liệu vô lí trong thực tế, từ hiểu được hai cách, lỗi chính tả làm đổi nghĩa.
+- Câu dùng kiến thức ngoài phạm vi đã nêu.
+- Phương án nhiễu lộ: dài hơn hẳn, khác dạng, vô lí. Đáp án đúng dồn vào một chữ cái.
+- Câu trùng ý nhau, hoặc câu này lộ đáp án câu kia.
+
+## 4. Kiểm cấu trúc
+
+So với cấu trúc giáo viên chọn. Trường có ma trận riêng thì theo ma trận đó.
+
+| | Theo Công văn 7991 | Giống đề tốt nghiệp THPT môn Toán |
+|---|---|---|
+| Nhiều lựa chọn | khoảng 3 điểm | 3 điểm, 12 câu |
+| Đúng/Sai | khoảng 2 điểm | 4 điểm, 4 câu |
+| Trả lời ngắn | khoảng 2 điểm | 3 điểm, 6 câu |
+| Tự luận | khoảng 3 điểm | không có |
+
+- Ba mức Biết, Hiểu, Vận dụng, định hướng 40%, 30%, 30%. Môn không hợp dạng trả lời ngắn thì điểm phần đó thường dồn sang Đúng/Sai.
+- Cộng lại điểm từng câu, từng phần, cả đề.
+- Điểm phần Đúng/Sai có hai cách đang dùng: mỗi ý 0,25; hoặc 0,1 / 0,25 / 0,5 / 1 theo số ý đúng. Chỉ báo khi đề không ghi cách tính hoặc tự mâu thuẫn. Không nói cách nào là sai.
+- Đề chỉ là một phần trích thì không báo thiếu câu.
+
+## 5. Trả kết quả
+
+Mở đầu bằng một dòng: **Có N lỗi phải sửa, M chỗ nên xem lại.** Rồi:
+
+**Phải sửa**
+
+| Câu | Lỗi | Vì sao (lời giải ngắn) | Cách sửa nhỏ nhất |
+|---|---|---|---|
+
+**Nên xem lại**: cùng bảng, dành cho điều chưa chắc hoặc thuộc về cách chọn của giáo viên.
+
+**Chưa kiểm được**: câu, lí do.
+
+**Đã giải lại và khớp**: liệt kê số câu, để giáo viên biết câu nào đã kiểm.
+
+Quy tắc:
+
+- Lỗi nào cũng phải chỉ ra được bằng lời giải hoặc trích đúng chữ trong đề. Không chứng minh được thì đưa xuống "Nên xem lại".
+- Đề không có lỗi thì nói không tìm thấy lỗi. Không bịa cho đủ.
+- Không viết lại cả đề. Giáo viên nhờ thì mới sửa.
+- Kết thúc bằng đúng một câu: AI có thể sót hoặc báo nhầm, thầy cô xem lại trước khi dùng.
+</script><script type="text/plain" id="de">ĐỀ MẪU (rút gọn) - TOÁN 12, CUỐI KÌ I
+Phạm vi: ứng dụng đạo hàm để khảo sát hàm số; vectơ và hệ trục toạ độ trong không gian.
+
+PHẦN I. Nhiều lựa chọn (mỗi câu 0,25 điểm)
+Câu 1. Hàm số y = x^3 - 3x + 2 đồng biến trên khoảng nào?
+A. (-1; 1)   B. (1; +∞)   C. (-∞; 1)   D. (-2; 0)
+Câu 2. Giá trị lớn nhất của f(x) = x^3 - 3x trên đoạn [0; 2] bằng
+A. 2   B. -2   C. 0   D. 4
+Câu 3. Tiệm cận ngang của đồ thị hàm số y = (2x + 1)/(x - 1) là
+A. y = 2   B. x = 1   C. y = 1   D. y = 4/2
+Câu 4. Cho a = (1; 2; -1), b = (2; 0; 3). Tích vô hướng a.b bằng
+A. 1   B. -5   C. 5   D. 3
+Câu 5. Tích phân của 2x từ 0 đến 1 bằng
+A. 1   B. 2   C. 1/2   D. 0
+
+PHẦN II. Đúng/Sai (mỗi ý đúng 0,25 điểm)
+Câu 6. Cho hàm số f(x) = x^3 - 3x^2 + 1.
+a) f'(x) = 3x^2 - 6x.
+b) Hàm số đạt cực đại tại x = 2.
+c) Giá trị nhỏ nhất của f(x) trên [0; 3] bằng -3.
+d) Phương trình f(x) = m có ba nghiệm phân biệt khi -3 < m < 1.
+
+PHẦN III. Trả lời ngắn (mỗi câu 0,5 điểm)
+Câu 7. Một vật chuyển động theo s(t) = -t^3 + 6t^2 + 2t (s tính bằng mét, t tính bằng giây, t ≥ 0). Vận tốc lớn nhất của vật bằng bao nhiêu m/s?
+Câu 8. Từ tấm tôn vuông cạnh 12 dm, cắt bốn góc bốn hình vuông bằng nhau rồi gấp thành hộp không nắp. Thể tích lớn nhất của hộp bằng bao nhiêu dm^3?
+
+PHẦN IV. Tự luận (3,0 điểm)
+Câu 9 (1,5 điểm). Khảo sát sự biến thiên và vẽ đồ thị hàm số y = (x - 1)/(x + 1).
+Câu 10 (1,0 điểm). Tìm m để hàm số y = x^3 - 3mx^2 + 3x đồng biến trên R.
+
+ĐÁP ÁN
+1A 2A 3A 4A 5A. Câu 6: a Đ, b Đ, c Đ, d Đ. Câu 7: 14. Câu 8: 128. Câu 10: -1 < m < 1.
+</script>
+<script>{
+const $=i=>document.getElementById(i),body=$('src').textContent.trim().split('---\n').slice(2).join('---\n').trim();
+const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textContent=ok}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const y=document.execCommand('copy');a.remove();m.textContent=y?ok:'Trình duyệt chặn chép tự động. Thầy cô mở trang bằng Chrome rồi thử lại.'}};
+const dau='Hãy làm đúng theo hướng dẫn dưới đây để kiểm đề của tôi.\n\n'+body+'\n\n---\n\n';
+$('f').onsubmit=e=>{e.preventDefault();copy(dau+'THÔNG TIN ĐỀ\nMôn '+$('mon').value+', lớp '+$('lop').value+'\nCấu trúc: '+$('ct').value+'\nPhạm vi: '+($('pv').value.trim()||'chưa nêu, bỏ qua bước kiểm phạm vi')+'\n\nĐề và đáp án tôi đính kèm hoặc dán bên dưới. Nếu chưa thấy đề, hãy nhắc tôi gửi.\n',$('msg'),'Đã chép. Dán vào AI rồi đính kèm file đề.')};
+$('thu').onclick=()=>copy(dau+$('de').textContent.trim(),$('msg'),'Đã chép kèm đề mẫu. Dán vào AI rồi đếm xem nó bắt được mấy lỗi.');
+$('gop').onclick=()=>copy('GÓP Ý KIỂM ĐỀ\n'+[['Đúng / nhầm','g1'],['Bỏ sót','g2'],['Thời gian soát một đề','g3'],['Giá sẽ trả','g4'],['Vì sao không dùng lại','g5']].map(([a,b])=>a+': '+($(b).value.trim()||'chưa ghi')).join('\n'),$('m3'),'Đã chép, dán vào Zalo.');
+}</script></body></html>

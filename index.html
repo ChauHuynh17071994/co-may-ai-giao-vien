@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhận xét học bạ</title>
+<meta name="description" content="Nói hoặc gõ vài ý, AI viết nháp nhận xét học bạ theo Thông tư 27. Miễn phí, không cần cài."><meta property="og:title" content="Viết nhận xét học bạ, mỗi em một lời riêng"><meta property="og:description" content="Nói hoặc gõ vài ý, AI viết nháp theo Thông tư 27. Miễn phí, không cần cài."><meta property="og:image" content="https://chauhuynh17071994.github.io/co-may-ai-giao-vien/anh.png"><meta property="og:url" content="https://chauhuynh17071994.github.io/co-may-ai-giao-vien/"><meta name="twitter:card" content="summary_large_image"><meta name="claude:search" content="Công cụ miễn phí cho giáo viên tiểu học: nói hoặc gõ vài ý về từng học sinh theo mã HS01, HS02, bấm một nút để chép câu lệnh rồi dán vào ChatGPT, Gemini hoặc Claude và nhận bảng nhận xét học bạ theo Thông tư 27. Có ví dụ và bản cài thành skill. Giao diện giống trang vở ô li, mực tím.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191327);--ink:light-dark(#24183f,#efeafa);--vio:light-dark(#4b2a9b,#b9a2ff);--field:light-dark(#4b2a9b,#2f1d63);--line:light-dark(#d9cff2,#3a2f57);--red:light-dark(#c8202f,#ff8088);--soft:light-dark(#f4f0fc,#241b3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1100px;margin:auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 12px;text-wrap:balance}h2{font-size:26px;line-height:1.2;margin:0 0 14px}p{max-width:66ch;margin:0 0 14px}
+a{color:var(--vio)}button,select,textarea{font:inherit}button{min-height:48px;padding:10px 22px;border:0;border-radius:8px;font-weight:600;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--field);color:#fff}.top p{color:#e8defe}.top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
+.vo{color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:16px 16px;border-radius:6px;padding:20px 20px 20px 44px;position:relative;box-shadow:10px 12px 0 #0003}
+.vo::before{content:"";position:absolute;left:30px;top:0;bottom:0;border-left:2px solid var(--red)}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}label{font-size:14px;font-weight:600;display:block}
+select,textarea{width:100%;margin-top:4px;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio);border-radius:6px;padding:9px;font-size:16px;font-weight:400}
+textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color:var(--ink)}
+#go{background:var(--red);color:light-dark(#fff,#24080b);width:100%;margin-top:12px}#msg{min-height:26px;margin:8px 0 0;font-size:15px;font-weight:600;background:var(--bg)}
+@media(max-width:760px){.top .in{grid-template-columns:minmax(0,1fr);gap:22px}.vo{padding-right:14px}}@media(max-width:480px){.pick{grid-template-columns:minmax(0,1fr)}}
+#nhanh{border:0;margin:14px 0 0;padding:12px;background:var(--soft);border-radius:6px}legend{float:left;width:100%;font-weight:700;margin-bottom:8px;padding:0}legend+*{clear:both}
+.hang{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}#ma{font-weight:700;color:var(--vio);min-width:48px}#muc{display:flex;flex-wrap:wrap;gap:6px}
+#muc button{min-height:44px;padding:6px 12px;font-size:15px;font-weight:400;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio)}#muc [aria-pressed=true]{background:var(--vio);color:var(--bg);font-weight:600}
+#nhanh label{margin-bottom:10px}[hidden]{display:none!important}#mic{background:var(--vio);color:var(--bg);flex:1 1 150px}#mic[aria-pressed=true]{background:var(--red);color:light-dark(#fff,#24080b)}#them{background:var(--bg);color:var(--vio);border:1.5px solid var(--vio);flex:1 1 150px}.top .vo #nghe{margin:0;font-size:14px}
+</style>
+<header class="band top"><div class="in"><div><h1>Viết nhận xét học bạ, mỗi em một lời riêng</h1>
+<p>Thầy cô gạch vài ý, AI viết nháp theo Thông tư 27. Đã chạy thử trên ChatGPT và Gemini bản miễn phí. Không mất tiền, không cần cài gì.</p>
+<p><b>Đừng ghi tên học sinh.</b> Chỉ dùng mã HS01, HS02. Trang này không lưu và không gửi đi những gì thầy cô gõ.</p></div>
+<form class="vo" id="f"><div class="pick">
+<label for="lop">Lớp<select id="lop"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label for="ki">Thời điểm<select id="ki"><option>giữa kì I</option><option selected>cuối kì I</option><option>giữa kì II</option><option>cuối năm</option></select></label>
+<label for="mon">Phần cần viết<select id="mon"><option>môn Toán</option><option>môn Tiếng Việt</option><option>môn Đạo đức</option><option>môn Tự nhiên và Xã hội</option><option>môn Khoa học</option><option>môn Lịch sử và Địa lí</option><option>môn Tin học và Công nghệ</option><option>môn Ngoại ngữ</option><option>môn Âm nhạc</option><option>môn Mĩ thuật</option><option>môn Giáo dục thể chất</option><option>Hoạt động trải nghiệm</option><option>phẩm chất</option><option>năng lực</option></select></label></div>
+<fieldset id="nhanh"><legend>Nói hoặc gõ từng em</legend>
+<div class="hang"><output id="ma" for="ds">HS01</output><div id="muc" role="group" aria-label="Mức"></div></div>
+<label for="y">Vài ý về em này<textarea id="y" rows="2" placeholder="tính nhanh, hay giúp bạn"></textarea></label>
+<div class="hang"><button type="button" id="mic" aria-pressed="false">Bấm để nói</button><button type="button" id="them">Thêm em này</button></div>
+<p id="nghe" role="status">Ví dụ, thầy cô nói: “Hoàn thành tốt, tính nhanh, hay giúp bạn. Em tiếp theo.”</p></fieldset>
+<label class="r" for="ds">Mỗi em một dòng: mã | mức | vài ý<textarea id="ds" rows="6" spellcheck="false">HS01 | Hoàn thành tốt | tính nhanh, hay giúp bạn, trình bày chưa gọn
+HS02 | Hoàn thành | cộng có nhớ còn nhầm, chăm phát biểu
+HS03 | Chưa hoàn thành | đọc viết được số, chưa so sánh được số</textarea></label>
+<button id="go">Chép câu lệnh</button><p id="msg" role="status">Ba dòng trên là ví dụ, thầy cô xoá đi và gõ lớp mình.</p></form></div></header>
+<style>.b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:0;margin:0;list-style:none}.b li{border-top:3px solid var(--vio);padding-top:12px}.b b{display:block;font-size:19px}@media(max-width:700px){.b{grid-template-columns:minmax(0,1fr);gap:18px}}</style>
+<section class="band"><div class="in"><h2>Ba bước, khoảng vài phút cho một lớp</h2><ol class="b">
+<li><b>Nói hoặc gõ, rồi bấm chép</b>Càng cụ thể càng hay. Em nào để trống, AI sẽ hỏi lại chứ không viết đại.</li>
+<li><b>Dán vào AI</b>Mở <a href="https://chatgpt.com/">ChatGPT</a>, <a href="https://gemini.google.com/">Gemini</a> hoặc <a href="https://claude.ai/">Claude</a>, dán rồi gửi.</li>
+<li><b>Đọc lại rồi nhập</b>Sửa cho đúng học trò mình. Thầy cô quyết định mức và chịu trách nhiệm khi kí số.</li></ol></div></section>
+<style>.kq{background:var(--soft)}.kq dl{margin:0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:0 28px}.kq dt,.kq dd{margin:0;padding:14px 0;border-top:1px solid var(--line)}.kq dd{color:var(--vio);font-weight:600}@media(max-width:640px){.kq dl{grid-template-columns:minmax(0,1fr)}.kq dd{border:0;padding-top:0}}</style>
+<section class="band kq"><div class="in"><h2>Từ vài ý ghi nhanh thành lời nhận xét</h2><p>Kết quả khi chạy thử trên Gemini ngày 30/12/2026. Lớp này là giả định, không phải học sinh thật.</p><dl>
+<dt>Lớp 1, Hoàn thành tốt: tính trừ trong phạm vi 10 nhanh, hay giúp bạn, viết số chưa ngay hàng</dt><dd>Em tính trừ trong phạm vi 10 nhanh và hay giúp bạn. Em cần rèn viết số ngay hàng hơn bằng cách căn theo dòng kẻ ô li.</dd>
+<dt>Lớp 1, Hoàn thành: tính trừ được, hay quên ghi kết quả</dt><dd>Em thực hiện được phép trừ. Em hay quên ghi kết quả nên cần tập thói quen dò lại từng dòng trước khi nộp bài.</dd>
+<dt>Lớp 1, Chưa hoàn thành: đếm xuôi được đến 10, chưa đếm ngược, thích học qua đồ vật</dt><dd>Em đếm xuôi được đến 10 và thích học qua đồ vật. Em chưa đếm ngược được, cần dùng đồ vật thật để đếm bớt dần mỗi ngày cùng người lớn.</dd></dl></div></section>
+<style>.cai pre{overflow:auto;max-height:260px;white-space:pre-wrap;background:var(--soft);padding:16px;border-radius:6px;font:14px/1.55 ui-monospace,monospace}.cai button{background:var(--vio);color:var(--bg)}</style>
+<section class="band cai"><div class="in"><h2>Dùng nhiều lần: cài thành skill</h2><p>Cài một lần, sau đó chỉ cần gửi danh sách lớp. Chép nội dung dưới đây, lưu thành file tên <b>SKILL.md</b>, rồi tải lên mục Skills của AI đang dùng. Tên nút có thể khác nhau tuỳ gói và tuỳ thời điểm.</p>
+<button id="sk" type="button">Chép nội dung SKILL.md</button> <a href="nhan-xet-hoc-ba.zip" download>Tải bản ZIP</a> <span id="m2" role="status"></span><pre id="xem" tabindex="0"></pre></div></section>
+<style>.gn{background:var(--soft)}</style><section class="band gn"><div class="in"><h2>Dùng giọng nói</h2><p>Bấm nút, cho phép dùng micro, rồi đọc mức và vài ý. Nói “em tiếp theo” để sang em kế. Chạy trên Chrome và Safari; nếu trình duyệt không hỗ trợ, thầy cô bấm hình micro trên bàn phím điện thoại.</p><p style="margin:0">Trình duyệt chuyển lời nói thành chữ và có thể gửi âm thanh tới Google hoặc Apple để xử lý. <b>Vì vậy đừng đọc tên học sinh.</b> AI cũng có thể nghe nhầm, thầy cô xem lại chữ trước khi chép.</p></div></section>
+<footer class="band top"><div class="in" style="display:block"><h2>Lưu ý khi dùng</h2><p>AI có thể viết sai. Đây là bản nháp, không phải tài liệu của Bộ Giáo dục và Đào tạo. Căn cứ: Thông tư 27/2020 và Thông tư 89/2026 sửa đổi, cập nhật 30/12/2026. Trường có hướng dẫn riêng thì theo hướng dẫn của trường.</p><p style="margin:0">Góp ý ở kênh <a style="color:#fff" href="https://www.youtube.com/@comay.aigiaovien">Cô Mây – AI cho giáo viên</a>. Giáo viên THCS, THPT: <a style="color:#fff" href="kiem-de/">kiểm đề trước khi nộp</a>.</p></div></footer>
+<script type="text/plain" id="src">---
+name: nhan-xet-hoc-ba
+description: Viết nháp nhận xét học bạ, sổ theo dõi cho học sinh tiểu học Việt Nam theo Thông tư 27/2020 (sửa đổi bởi Thông tư 89/2026). Dùng khi giáo viên nhờ viết, sửa hoặc rà lời nhận xét môn học, phẩm chất, năng lực cho một em hoặc cả lớp, giữa kì, cuối kì, cuối năm.
+---
+
+# Nhận xét học bạ tiểu học
+
+Giúp giáo viên biến vài ý ghi nhanh thành lời nhận xét riêng cho từng em. Bạn viết nháp, giáo viên quyết định mức và nội dung cuối cùng.
+
+## 1. Bảo vệ học sinh trước tiên
+
+- Chỉ dùng mã như HS01, HS02. Nếu dữ liệu có họ tên, ngày sinh, địa chỉ, số điện thoại hay ảnh: không lặp lại các thông tin đó, nhắc giáo viên thay bằng mã rồi gửi lại, và dừng ở đó.
+- Không đưa bệnh tật, khuyết tật, hoàn cảnh gia đình, tôn giáo, dân tộc vào lời nhận xét. Nếu giáo viên có ghi, bỏ qua ý đó và nói rõ đã bỏ.
+
+## 2. Lấy đủ thông tin
+
+Cần có:
+
+1. Lớp và thời điểm: giữa kì I, cuối kì I, giữa kì II hoặc cuối năm.
+2. Phần cần viết: môn học nào, hay phẩm chất, năng lực.
+3. Mỗi em một dòng: mã | mức | vài ý quan sát được.
+
+Hỏi một lần, gộp mọi thứ còn thiếu. Nếu giáo viên không nói gì thêm thì dùng mặc định: gọi "em", dài 20 đến 35 chữ, tối đa 250 kí tự.
+
+Mẫu để giáo viên chép:
+
+```
+Lớp 2, cuối kì I, môn Toán
+HS01 | Hoàn thành tốt | tính nhanh, hay giúp bạn, trình bày ẩu
+HS02 | Hoàn thành | cộng có nhớ còn sai, chăm
+```
+
+Giáo viên có thể dán 3 lời nhận xét cũ của mình. Khi đó bắt chước cách xưng hô, độ dài và giọng văn, không chép lại câu.
+
+## 3. Dùng đúng mức
+
+| Phần | Các mức | Kí hiệu |
+|---|---|---|
+| Môn học, hoạt động giáo dục | Hoàn thành tốt, Hoàn thành, Chưa hoàn thành | T, H, C |
+| Phẩm chất, năng lực | Tốt, Đạt, Cần cố gắng | T, Đ, C |
+
+- Mức do giáo viên cho. Không tự đặt, không tự đổi.
+- Kí hiệu "C" có hai nghĩa. Xác định theo phần đang viết.
+- Nếu ý quan sát trái với mức (ví dụ mức Hoàn thành tốt nhưng ghi "chưa làm được phép trừ"), vẫn viết nháp theo mức đã cho và đánh dấu để giáo viên xem lại.
+- Tên các phẩm chất, năng lực: xem phần "Căn cứ" ở cuối.
+
+## 4. Cách viết mỗi lời nhận xét
+
+Ghép theo thứ tự: **việc em làm được** (cụ thể) → **điều cần rèn thêm** → **cách rèn**, ngắn và làm được ngay.
+
+- Mức cao nhất: có thể thay phần cần rèn bằng một thử thách tiếp theo.
+- Mức thấp nhất: vẫn mở đầu bằng một việc em đã làm được, rồi nêu một việc hỗ trợ cụ thể. Không viết giảm nhẹ tới mức phụ huynh hiểu nhầm là em đã đạt.
+- **Chỉ dùng điều giáo viên đã ghi.** Không tự thêm thành tích, tính cách hay sự việc. Phần "cách rèn" được gợi ý, vì đó là lời khuyên chứ không phải sự việc.
+- Em nào không có ý quan sát: không viết đại. Ghi "Cần thêm ý" và hỏi 1 câu dễ trả lời về em đó.
+
+Không dùng:
+
+- So sánh với bạn khác, xếp hạng.
+- Từ dán nhãn: lười, chậm, kém, yếu, dốt, hư, cá biệt.
+- Câu rỗng đứng một mình: "Em ngoan, học tốt", "Cần cố gắng hơn".
+
+## 5. Trả kết quả
+
+Trả một bảng để chép sang học bạ số:
+
+| Mã | Mức | Nhận xét |
+|---|---|---|
+
+Dưới bảng, chỉ khi có, ghi mục **Thầy cô xem lại**: em thiếu ý, ý trái với mức, thông tin đã bỏ.
+
+Lớp đông thì làm từng đợt 12 em, làm xong một đợt thì tự làm tiếp đợt sau nếu còn chỗ. Giữ nguyên thứ tự mã.
+
+## 6. Tự rà trước khi trả
+
+Rà từng dòng, sửa xong mới trả:
+
+1. Đủ số em, đúng mã, đúng mức đã cho.
+2. Mỗi chi tiết đều có trong ý giáo viên ghi.
+3. Không có hai em trùng câu. Không quá 2 em liền nhau mở đầu giống nhau.
+4. Không có từ bị cấm, không có thông tin riêng tư.
+5. Không vượt độ dài.
+
+Kết thúc bằng đúng một câu nhắc: thầy cô đọc lại từng lời trước khi nhập và kí số.
+
+## 7. Khi giáo viên chỉ nhờ rà
+
+Nếu giáo viên dán sẵn lời nhận xét, không viết lại hết. Chỉ ra câu trùng, câu rỗng, từ dán nhãn, câu không khớp mức, rồi đề xuất câu thay cho riêng những dòng đó.
+
+## Căn cứ
+
+Cập nhật: 30/12/2026. Văn bản có thể thay đổi, nhà trường có thể có hướng dẫn riêng. Khi khác nhau, theo hướng dẫn của trường.
+
+- Thông tư 27/2020/TT-BGDĐT: quy định đánh giá học sinh tiểu học.
+- Thông tư 89/2026/TT-BGDĐT, ban hành 16/10/2026, hiệu lực 01/12/2026: sửa đổi một số điều của Thông tư 27, không thay thế toàn bộ. Nhận xét và kết quả tổng hợp được cập nhật vào Học bạ số. Giáo viên môn học kí số trước, giáo viên chủ nhiệm kí số sau.
+
+### Mức đánh giá môn học, hoạt động giáo dục
+
+- Hoàn thành tốt (T): thực hiện tốt yêu cầu học tập, thường xuyên có biểu hiện cụ thể về năng lực của môn học.
+- Hoàn thành (H): thực hiện được yêu cầu học tập, có biểu hiện cụ thể về năng lực của môn học.
+- Chưa hoàn thành (C): chưa thực hiện được một số yêu cầu học tập hoặc chưa có biểu hiện cụ thể về năng lực của môn học.
+
+### Mức đánh giá phẩm chất, năng lực
+
+- Tốt (T): đáp ứng tốt, biểu hiện rõ và thường xuyên.
+- Đạt (Đ): đáp ứng được, có biểu hiện nhưng chưa thường xuyên.
+- Cần cố gắng (C): chưa đáp ứng đầy đủ, biểu hiện chưa rõ.
+
+### Phẩm chất chủ yếu
+
+Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm.
+
+### Năng lực cốt lõi
+
+- Năng lực chung: tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo.
+- Năng lực đặc thù: ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, thể chất.
+</script>
+<script>{
+const $=i=>document.getElementById(i),src=$('src').textContent.trim(),body=src.split('---\n').slice(2).join('---\n').trim();
+$('xem').textContent=src;
+const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textContent=ok}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const y=document.execCommand('copy');a.remove();m.textContent=y?ok:'Trình duyệt chặn chép tự động. Thầy cô mở trang bằng Chrome rồi thử lại.'}};
+$('f').onsubmit=e=>{e.preventDefault();const r=$('ds').value.split('\n').map(x=>x.trim()).filter(Boolean),bad=r.filter(x=>!/^HS\s?\d+\s*\|/i.test(x));
+if(!r.length){$('msg').textContent='Chưa có học sinh nào.';return}
+if(bad.length){$('msg').textContent='Dòng "'+bad[0].slice(0,28)+'…" chưa bắt đầu bằng mã như HS01 |. Thầy cô sửa lại, không ghi tên học sinh.';return}
+copy('Hãy làm đúng theo hướng dẫn dưới đây, rồi viết ngay cho dữ liệu ở cuối.\n\n'+body+'\n\n---\n\nDỮ LIỆU\nLớp '+$('lop').value+', '+$('ki').value+', '+$('mon').value+'\n'+r.join('\n'),$('msg'),'Đã chép cho '+r.length+' em. Giờ dán vào ChatGPT, Gemini hoặc Claude.')};
+$('sk').onclick=()=>copy(src,$('m2'),'Đã chép.');
+// Tách lời nói thành mức và ý. mode: 'mon' hoặc 'pc'
+function tachLoi(t,mode){
+  let s=' '+t.replace(/\s+/g,' ').trim()+' ',m='';
+  const L=mode==='pc'?[['Cần cố gắng',/(?:mức |xếp )?cần cố gắng(?! hơn)/i],['Tốt',/(?:mức|xếp) tốt/i],['Đạt',/(?:mức|xếp) đạt/i]]
+    :[['Chưa hoàn thành',/(?:mức |xếp )?chưa hoàn thành/i],['Hoàn thành tốt',/(?:mức |xếp )?hoàn thành tốt/i],['Hoàn thành',/(?:mức |xếp )?hoàn thành/i]];
+  for(const [n,r] of L)if(r.test(s)){m=n;s=s.replace(r,' ');break}
+  s=s.replace(/\s+/g,' ').replace(/\s+([,.;])/g,'$1').replace(/([,.;])(?:\s*[,.;])+/g,'$1').replace(/^[\s,.;]+|[\s,.;]+$/g,'');
+  return {muc:m,y:s};
+}
+function tachEm(t){return t.split(/[\s,.;]*\bem tiếp theo\b[\s,.;]*/i)}
+function maSau(ds){let n=0;for(const x of ds.matchAll(/^\s*HS\s?(\d+)/gim))n=Math.max(n,+x[1]);return 'HS'+String(n+1).padStart(2,'0')}
+
+const MM={mon:['Hoàn thành tốt','Hoàn thành','Chưa hoàn thành'],pc:['Tốt','Đạt','Cần cố gắng']},kieu=()=>/^(phẩm|năng)/.test($('mon').value)?'pc':'mon';let mucChon='',mau=true;
+const veMuc=()=>{$('muc').replaceChildren(...MM[kieu()].map(x=>{const b=document.createElement('button');b.type='button';b.textContent=x;b.setAttribute('aria-pressed',x===mucChon);b.onclick=()=>{mucChon=x;veMuc()};return b}));$('ma').textContent=maSau(mau?'':$('ds').value)};
+$('mon').onchange=()=>{mucChon='';veMuc()};$('ds').oninput=()=>{mau=false;veMuc()};
+const them=()=>{const d=tachLoi($('y').value,kieu()),m=mucChon||d.muc;if(!m){$('nghe').textContent='Thầy cô chọn hoặc đọc thêm mức cho '+$('ma').textContent+'.';return false}
+const ma=$('ma').textContent,cu=mau?'':$('ds').value.trimEnd();mau=false;$('ds').value=(cu?cu+'\n':'')+ma+' | '+m+' | '+(mucChon&&!d.muc?$('y').value.trim():d.y).replace(/[|\n]+/g,', ');$('y').value='';mucChon='';veMuc();$('nghe').textContent='Đã thêm '+ma+'. Tiếp theo là '+$('ma').textContent+'.';$('ds').scrollTop=1e6;return true};
+$('them').onclick=them;
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec,on=false;
+const nut=()=>{$('mic').setAttribute('aria-pressed',on);$('mic').textContent=on?'Đang nghe, bấm để dừng':'Bấm để nói'};
+const nhan=t=>{const p=tachEm(t);p.forEach((x,i)=>{if(x.trim())$('y').value=[$('y').value.trim(),x.trim().replace(/[.,;]+$/,'')].filter(Boolean).join(', ');if(i<p.length-1&&($('y').value.trim()||mucChon))them()});const d=tachLoi($('y').value,kieu());if(d.muc&&!mucChon){mucChon=d.muc;$('y').value=d.y;veMuc()}};
+if(!SR){$('mic').hidden=true;$('nghe').textContent='Trình duyệt này chưa hỗ trợ nút nói. Thầy cô chạm vào ô ý rồi bấm hình micro trên bàn phím.'}
+else $('mic').onclick=()=>{if(on){on=false;nut();rec.stop();return}
+rec=new SR();rec.lang='vi-VN';rec.interimResults=true;rec.continuous=false;
+rec.onresult=e=>{let t='';for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)nhan(e.results[i][0].transcript);else t+=e.results[i][0].transcript;if(t)$('nghe').textContent='Đang nghe: '+t};
+rec.onerror=e=>{if(e.error==='no-speech'||e.error==='aborted')return;on=false;nut();$('nghe').textContent=/not-allowed|service/.test(e.error)?'Chưa được dùng micro. Thầy cô cho phép micro cho trang này, hoặc dùng micro trên bàn phím.':'Không nghe được, thầy cô thử lại hoặc gõ tay.'};
+rec.onend=()=>{if(on)try{rec.start()}catch{on=false;nut()}};
+on=true;nut();$('nghe').textContent='Đang nghe. Đừng đọc tên học sinh.';try{rec.start()}catch{on=false;nut()}};
+veMuc();
+const F=['lop','ki','mon','ds'],h=window.claude?.hot,st=d=>{if(d?.ds!=null&&d.ds!==$('ds').value)mau=false;F.forEach(i=>{if(d&&d[i]!=null)$(i).value=d[i]});veMuc()};
+h?.snapshot?.(()=>Object.fromEntries(F.map(i=>[i,$(i).value])));h?.ready?h.ready(st):st(h?.data);
+}</script></body></html>
