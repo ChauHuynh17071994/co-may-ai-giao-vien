@@ -30,7 +30,7 @@ textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color
 </style>
 <header class="band top"><div class="in"><div><h1>Viết nhận xét học bạ, mỗi em một lời riêng</h1>
 <p>Thầy cô gạch vài ý, AI viết nháp theo Thông tư 27. Đã chạy thử trên ChatGPT và Gemini bản miễn phí. Không mất tiền, không cần cài gì.</p>
-<p><b>Đừng ghi tên học sinh.</b> Chỉ dùng mã HS01, HS02. Danh sách lớp không bị gửi đi đâu. Trang chỉ đếm lượt bấm nút bằng một mã ngẫu nhiên.</p></div>
+<p><b>Đừng ghi tên học sinh.</b> Chỉ dùng mã HS01, HS02. Danh sách lớp không bị gửi đi đâu. Trang chỉ đếm lượt xem và lượt bấm nút bằng một mã ngẫu nhiên, kèm loại máy, tỉnh thành ước lượng và nơi bấm link; không lưu địa chỉ IP.</p></div>
 <form class="vo" id="f"><div class="pick">
 <label for="lop">Lớp<select id="lop"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
 <label for="ki">Thời điểm<select id="ki"><option>giữa kì I</option><option selected>cuối kì I</option><option>giữa kì II</option><option>cuối năm</option></select></label>
@@ -186,8 +186,8 @@ const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textCont
 $('f').onsubmit=e=>{e.preventDefault();const r=$('ds').value.split('\n').map(x=>x.trim()).filter(Boolean),bad=r.filter(x=>!/^HS\s?\d+\s*\|/i.test(x));
 if(!r.length){$('msg').textContent='Chưa có học sinh nào.';return}
 if(bad.length){$('msg').textContent='Dòng "'+bad[0].slice(0,28)+'…" chưa bắt đầu bằng mã như HS01 |. Thầy cô sửa lại, không ghi tên học sinh.';return}
-copy('Hãy làm đúng theo hướng dẫn dưới đây, rồi viết ngay cho dữ liệu ở cuối.\n\n'+body+'\n\n---\n\nDỮ LIỆU\nLớp '+$('lop').value+', '+$('ki').value+', '+$('mon').value+'\n'+r.join('\n'),$('msg'),'Đã chép cho '+r.length+' em. Giờ dán vào ChatGPT, Gemini hoặc Claude.');CM.gui(mau?'chép thử ví dụ':'chép câu lệnh')};
-$('sk').onclick=()=>{copy(src,$('m2'),'Đã chép.');CM.gui('chép skill')};document.querySelector('a[download]').addEventListener('click',()=>CM.gui('tải skill'));
+copy('Hãy làm đúng theo hướng dẫn dưới đây, rồi viết ngay cho dữ liệu ở cuối.\n\n'+body+'\n\n---\n\nDỮ LIỆU\nLớp '+$('lop').value+', '+$('ki').value+', '+$('mon').value+'\n'+r.join('\n'),$('msg'),'Đã chép cho '+r.length+' em. Giờ dán vào ChatGPT, Gemini hoặc Claude.');CM.gui(mau?'chép thử ví dụ':'chép câu lệnh');CM.hoiXung($('msg'))};
+$('sk').onclick=()=>{copy(src,$('m2'),'Đã chép.');CM.gui('chép skill');CM.hoiXung($('m2'))};document.querySelector('a[download]').addEventListener('click',()=>{CM.gui('tải skill');CM.hoiXung($('m2'))});
 CM.noiGopY($('gop'),$('m3'),()=>[['Khó nhất','g1'],['Muốn thêm','g2'],['Dạy','g3']].filter(([,b])=>$(b).value.trim()).map(([a,b])=>a+': '+$(b).value.trim()).join('\n'));
 // Tách lời nói thành mức và ý. mode: 'mon' hoặc 'pc'
 function tachLoi(t,mode){
