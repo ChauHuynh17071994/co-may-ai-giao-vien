@@ -52,7 +52,7 @@ textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color
 <dt>Tích phân nằm trong đề chỉ ôn đạo hàm và vectơ</dt><dd>Ngoài phạm vi</dd>
 <dt>Phần tự luận ghi 3 điểm, các câu cộng lại 2,5 điểm</dt><dd>Sai điểm</dd></dl></div></section>
 <style>.gy label{margin-bottom:14px}.gy button{background:var(--vio);color:var(--bg)}.gy .hai{max-width:900px}</style>
-<section class="band gy" id="gop-y"><div class="in"><h2>Thầy cô góp ý giúp, mất 1 phút</h2><p>Điền ô nào cũng được rồi bấm gửi. Đừng ghi tên trường hay tên học sinh. Đề của thầy cô không đi qua trang này; trang chỉ đếm lượt bấm nút bằng một mã ngẫu nhiên.</p><div class="hai">
+<section class="band gy" id="gop-y"><div class="in"><h2>Thầy cô góp ý giúp, mất 1 phút</h2><p>Điền ô nào cũng được rồi bấm gửi. Đừng ghi tên trường hay tên học sinh. Đề của thầy cô không đi qua trang này; trang chỉ đếm lượt xem và lượt bấm nút bằng một mã ngẫu nhiên, kèm loại máy, tỉnh thành ước lượng và nơi bấm link; không lưu địa chỉ IP.</p><div class="hai">
 <label for="g1">Nó bắt đúng mấy lỗi, báo nhầm mấy lỗi?<input id="g1"></label><label for="g2">Lỗi nào nó bỏ sót?<input id="g2"></label>
 <label for="g3">Đang mất bao lâu để soát một đề?<input id="g3"></label><label for="g4">Nếu tốt, thầy cô trả bao nhiêu một học kì?<input id="g4" placeholder="0đ cũng được, xin nói thật"></label>
 <label class="full" for="g5">Điều gì khiến thầy cô không dùng lại?<input id="g5"></label></div><button type="button" id="gop">Gửi góp ý</button> <span id="m3" role="status"></span></div></section>
@@ -175,7 +175,7 @@ Câu 10 (1,0 điểm). Tìm m để hàm số y = x^3 - 3mx^2 + 3x đồng biế
 const $=i=>document.getElementById(i),body=$('src').textContent.trim().split('---\n').slice(2).join('---\n').trim();
 const copy=async(t,m,ok)=>{try{await navigator.clipboard.writeText(t);m.textContent=ok}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const y=document.execCommand('copy');a.remove();if(y)m.textContent=ok;else CM.hienChu(t,m)}};
 const dau='Hãy làm đúng theo hướng dẫn dưới đây để kiểm đề của tôi.\n\n'+body+'\n\n---\n\n';
-$('f').onsubmit=e=>{e.preventDefault();copy(dau+'THÔNG TIN ĐỀ\nMôn '+$('mon').value+', lớp '+$('lop').value+'\nCấu trúc: '+$('ct').value+'\nPhạm vi: '+($('pv').value.trim()||'chưa nêu, bỏ qua bước kiểm phạm vi')+'\n\nĐề và đáp án tôi đính kèm hoặc dán bên dưới. Nếu chưa thấy đề, hãy nhắc tôi gửi.\n',$('msg'),'Đã chép. Dán vào AI rồi đính kèm file đề.');CM.gui('chép câu lệnh')};
+$('f').onsubmit=e=>{e.preventDefault();copy(dau+'THÔNG TIN ĐỀ\nMôn '+$('mon').value+', lớp '+$('lop').value+'\nCấu trúc: '+$('ct').value+'\nPhạm vi: '+($('pv').value.trim()||'chưa nêu, bỏ qua bước kiểm phạm vi')+'\n\nĐề và đáp án tôi đính kèm hoặc dán bên dưới. Nếu chưa thấy đề, hãy nhắc tôi gửi.\n',$('msg'),'Đã chép. Dán vào AI rồi đính kèm file đề.');CM.gui('chép câu lệnh');CM.hoiXung($('msg'))};
 $('thu').onclick=()=>{CM.gui('chép đề mẫu');copy(dau+$('de').textContent.trim(),$('msg'),'Đã chép kèm đề mẫu. Dán vào AI rồi đếm xem nó bắt được mấy lỗi.')};
 CM.noiGopY($('gop'),$('m3'),()=>[['Đúng / nhầm','g1'],['Bỏ sót','g2'],['Thời gian soát một đề','g3'],['Giá sẽ trả','g4'],['Vì sao không dùng lại','g5']].filter(([,b])=>$(b).value.trim()).map(([a,b])=>a+': '+$(b).value.trim()).join('\n'));
 }</script></body></html>
