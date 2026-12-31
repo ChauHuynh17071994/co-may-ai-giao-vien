@@ -1,0 +1,6 @@
+{
+  "name": "co-may-ai-giao-vien",
+  "private": true,
+  "engines": { "node": "22.x" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.25.0" }
+}

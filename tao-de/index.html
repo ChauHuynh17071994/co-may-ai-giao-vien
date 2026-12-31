@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tạo đề kiểm tra</title>
+<link rel="canonical" href="https://co-may-ai-giao-vien.vercel.app/tao-de/"><script>if(location.hostname.endsWith(".github.io"))location.replace("https://co-may-ai-giao-vien.vercel.app/tao-de/"+location.search+location.hash)</script><meta name="description" content="Chọn lớp, môn, phạm vi. AI soạn đề có đáp án, tự giải lại để soát, tải về file Word. Có sẵn ngân hàng đề. Bản thử miễn phí."><meta property="og:title" content="Tạo đề kiểm tra bằng AI"><meta property="og:description" content="Chọn lớp, môn, phạm vi. AI soạn đề có đáp án, tự giải lại để soát, tải về file Word. Bản thử miễn phí."><meta property="og:url" content="https://co-may-ai-giao-vien.vercel.app/tao-de/"><meta property="og:image" content="https://co-may-ai-giao-vien.vercel.app/anh.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191327);--ink:light-dark(#24183f,#efeafa);--vio:light-dark(#4b2a9b,#b9a2ff);--field:light-dark(#4b2a9b,#2f1d63);--line:light-dark(#d9cff2,#3a2f57);--red:light-dark(#c8202f,#ff8088);--soft:light-dark(#f4f0fc,#241b3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1100px;margin:auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 12px;text-wrap:balance}h2{font-size:26px;line-height:1.2;margin:0 0 14px}p{max-width:66ch;margin:0 0 14px}
+a{color:var(--vio)}button,select,textarea{font:inherit}button{min-height:48px;padding:10px 22px;border:0;border-radius:8px;font-weight:600;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.top{background:var(--field);color:#fff}.top p{color:#e8defe}.top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
+.vo{color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:16px 16px;border-radius:6px;padding:20px 20px 20px 44px;position:relative;box-shadow:10px 12px 0 #0003}
+.vo::before{content:"";position:absolute;left:30px;top:0;bottom:0;border-left:2px solid var(--red)}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}label{font-size:14px;font-weight:600;display:block}
+select,textarea{width:100%;margin-top:4px;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio);border-radius:6px;padding:9px;font-size:16px;font-weight:400}
+textarea{line-height:1.6;resize:vertical}.vo .r{margin-top:12px}.top .vo p{color:var(--ink)}
+#go,.do{background:var(--red);color:light-dark(#fff,#24080b)}#go{width:100%;margin-top:12px}#msg{min-height:26px;margin:8px 0 0;font-size:15px;font-weight:600;background:var(--bg)}
+@media(max-width:760px){.top .in{grid-template-columns:minmax(0,1fr);gap:22px}.vo{padding-right:14px}}@media(max-width:480px){.pick{grid-template-columns:minmax(0,1fr)}}
+.hai{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}.hai .full{grid-column:1/-1}input{font:inherit;width:100%;margin-top:4px;background:var(--bg);color:var(--ink);border:1.5px solid var(--vio);border-radius:6px;padding:9px;font-size:16px;font-weight:400}
+button:disabled{opacity:.6;cursor:default}[hidden]{display:none!important}
+.phu{background:var(--bg);color:var(--vio);border:1.5px solid var(--vio)}#chep{width:100%;margin-top:8px}
+.ds{list-style:none;margin:0 0 28px;padding:0}.ds li{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:14px 0}.ds div{flex:1 1 300px}.ds b{display:block;font-size:18px}.ds small{font-size:14px}h3{font-size:18px;margin:0 0 8px}
+#xem{background:var(--soft)}#xem h2{scroll-margin-top:16px}.nutt{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+#soat{border-left:4px solid var(--vio);background:var(--bg);padding:12px 16px;margin:0 0 20px;max-width:80ch}#soat.lech{border-color:var(--red)}#soat p{margin:0}#soat ul{margin:8px 0 0;padding-left:20px}
+#de{background:var(--bg);border-radius:6px;padding:clamp(16px,3vw,32px);max-width:80ch;overflow-wrap:anywhere}#de h3{margin:26px 0 10px;color:var(--vio)}#de>h3:first-child{margin-top:0}.cau{margin:0 0 18px;overflow-x:auto;overflow-y:hidden}.cau p{margin:0 0 6px}.pa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--rong,120px)),1fr));gap:4px 18px}
+.giai{border-left:3px solid var(--line);padding-left:12px;margin-top:6px;font-size:15px}.an .giai{display:none}@font-face{font-family:"STIX Two Math";src:url(stix-two-math.woff2) format("woff2");font-display:swap}math{font-family:"STIX Two Math",math}#de math{font-size:1.08em}#de .lien{white-space:nowrap}#de mtd{text-align:left}.cuon{overflow-x:auto;max-width:100%}#de table{border-collapse:collapse;margin:6px 0}#de td{border:1px solid var(--line);padding:4px 10px;text-align:center}
+.b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:0;margin:0;list-style:none}.b li{border-top:3px solid var(--vio);padding-top:12px}.b b{display:block;font-size:19px}@media(max-width:700px){.b{grid-template-columns:minmax(0,1fr);gap:18px}}
+.gy label{margin-bottom:14px}.gy .hai{max-width:900px}#gop{background:var(--vio);color:var(--bg)}
+</style></head><body data-trang="tao-de">
+<header class="band top"><div class="in"><div><h1>Tạo đề kiểm tra</h1>
+<p>Thầy cô chọn lớp, môn và phạm vi. AI soạn đề kèm đáp án, sau đó giải lại từng câu và chỉ ra chỗ lệch.</p>
+<p>Tải về file Word, công thức sửa được. <b>Bản thử, miễn phí</b>, mỗi ngày tạo được vài đề.</p>
+<p>Cần đề ngay? <a style="color:#fff" href="#ngan-hang">Lấy trong ngân hàng đề</a>.</p></div>
+<form class="vo" id="f"><div class="hai">
+<label for="lop">Lớp<select id="lop"><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option selected>12</option></select></label>
+<label for="mon">Môn<select id="mon"></select></label>
+<label class="full" for="loai">Cấu trúc đề<select id="loai"><option value="cv7991">Theo Công văn 7991, có tự luận</option><option value="thpt">Theo dạng đề tốt nghiệp THPT</option><option value="ngan">Đề 15 phút, 10 câu trắc nghiệm</option></select></label>
+<label class="full" for="muc">Mức độ<select id="muc"><option value="chuan">Chuẩn: Biết 40%, Hiểu 30%, Vận dụng 30%</option><option value="de">Dễ hơn: Biết 50%, Hiểu 30%, Vận dụng 20%</option><option value="kho">Khó hơn: Biết 30%, Hiểu 30%, Vận dụng 40%</option></select></label>
+<label class="full" for="pv">Phạm vi kiến thức<textarea id="pv" rows="2" maxlength="400" required minlength="5" placeholder="ví dụ: ứng dụng đạo hàm, vectơ trong không gian"></textarea></label></div>
+<button id="go">Tạo đề</button><button type="button" class="phu" id="chep">Chép câu lệnh, dùng AI của thầy cô</button><p id="msg" role="status">Ghi phạm vi càng rõ, đề càng sát.</p></form></div></header>
+<section class="band" id="xem" hidden><div class="in"><h2 id="ten" tabindex="-1"></h2><p id="pv2"></p>
+<div class="nutt"><button type="button" class="do" id="t1">Tải đề (Word)</button><button type="button" class="phu" id="t2">Tải đáp án (Word)</button><button type="button" class="phu" id="hien" aria-pressed="false">Hiện đáp án</button></div>
+<p id="m2" role="status" hidden></p><div id="soat" role="status"></div><div id="de" class="an"></div></div></section>
+<section class="band" id="ngan-hang"><div class="in"><h2>Ngân hàng đề</h2><div id="cua-toi" hidden><h3>Đề thầy cô đã tạo</h3><p>Lưu trong trình duyệt này, máy khác không thấy.</p><ul class="ds"></ul></div>
+<h3>Đề có sẵn</h3><p>Do AI soạn, các phép tính đã được kiểm bằng máy. Chưa có giáo viên duyệt, thầy cô đọc lại trước khi dùng.</p><ul class="ds" id="san"><li>Đang tải…</li></ul></div></section>
+<section class="band" style="background:var(--soft)"><div class="in"><h2>Cách AI làm đề</h2><ol class="b">
+<li><b>Soạn</b>Giải xong từng câu rồi mới ghi đáp án. Máy tự xáo phương án để đáp án không dồn vào một chữ cái.</li>
+<li><b>Giải lại</b>AI nhận đề không kèm đáp án trắc nghiệm, giải lại từ đầu. Máy so hai kết quả.</li>
+<li><b>Báo chỗ lệch</b>Câu nào hai lần giải khác nhau thì báo để thầy cô xem. AI vẫn có thể sai cả hai lần.</li></ol></div></section>
+<section class="band gy" id="gop-y"><div class="in"><h2>Thầy cô góp ý giúp, mất 1 phút</h2><p>Điền ô nào cũng được rồi bấm gửi. Đừng ghi tên trường hay tên học sinh.</p><div class="hai">
+<label for="g1">Đề dùng được ngay không, phải sửa mấy câu?<input id="g1"></label><label for="g2">Câu nào sai, sai chỗ nào?<input id="g2"></label>
+<label for="g3">Cần thêm môn hay dạng đề nào?<input id="g3"></label><label for="g4">Nếu tốt, thầy cô trả bao nhiêu một học kì?<input id="g4" placeholder="0đ cũng được, xin nói thật"></label></div><button type="button" id="gop">Gửi góp ý</button> <span id="m3" role="status"></span></div></section>
+<footer class="band top"><div class="in" style="display:block"><h2>Lưu ý</h2><p>Bấm "Tạo đề" thì lớp, môn, phạm vi được gửi tới AI Claude của Anthropic để soạn. Đừng ghi tên trường hay tên học sinh vào ô phạm vi. Trang không lưu đề của thầy cô trên máy chủ.</p><p>Trang đếm lượt xem, lượt bấm nút và lượt tạo đề trong ngày bằng một mã ngẫu nhiên, kèm loại máy, tỉnh thành ước lượng và nơi bấm link; không lưu địa chỉ IP. Đây không phải công cụ của Bộ Giáo dục và Đào tạo.</p><p style="margin:0">Đã có đề? <a style="color:#fff" href="../kiem-de/">Kiểm đề trước khi nộp</a>. Giáo viên tiểu học: <a style="color:#fff" href="../hoc-ba/">viết nhận xét học bạ</a>.</p></div></footer>
+<script src="../gop-y.js"></script><script src="katex.min.js"></script><script src="fflate.js"></script><script src="lenh.js"></script><script src="word.js"></script>
+<script>{
+const $=i=>document.getElementById(i),el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s)e.textContent=s;return e};
+const KHO='cm-de',doc=()=>{try{return JSON.parse(localStorage.getItem(KHO))||[]}catch{return[]}};
+const luu=ds=>{while(ds.length)try{localStorage.setItem(KHO,JSON.stringify(ds));return}catch{ds.pop()}};
+let dang=null,san=[];
+
+// Chữ xen công thức $...$; công thức hỏng thì hiện nguyên văn
+const cong=(e,t)=>{const m=String(t).split(/\$([^$]+)\$/);m.forEach((s,i)=>{if(!(i%2)){if(s)e.append(s);return}
+const o=el('span','lien'),d=m[i+1].match(/^[.,;:?!)]+/)||'';try{o.append(WORD.mathml(s))}catch{o.append('$'+s+'$')}if(d){o.append(d[0]);m[i+1]=m[i+1].slice(d[0].length)}e.append(o)});return e};
+const chu=(hop,t,dau)=>{let truoc=dau;const moi=()=>{const p=el('p');if(truoc){p.append(el('b','',truoc+' '));truoc=''}return p};
+for(const k of WORD.tach(t))if(k.bang){if(truoc)hop.append(moi());const c=el('div','cuon'),b=el('table');for(const h of k.bang){const r=b.insertRow();for(const o of h)cong(r.insertCell(),o)}c.append(b);hop.append(c)}else hop.append(cong(moi(),k.chu));if(truoc)hop.append(moi())};
+const giai=(hop,t,dau)=>{const g=el('div','giai');chu(g,t,dau);hop.append(g)};
+function hienDe(d){const c=LENH.cauTruc(d.loai,d.mon),ten=WORD.tenPhan(d,c),o=$('de');o.replaceChildren();
+const phan=(i,ds,ve)=>{if(!ds.length)return;o.append(el('h3','',ten[i]));ds.forEach((q,j)=>{const h=el('div','cau');ve(q,j,h);o.append(h)})};
+phan(0,d.phan1,(q,j,h)=>{chu(h,q.cau,'Câu '+(j+1)+'.');const p=el('div','pa');if(q.phuong_an.some(s=>s.length>45))p.style.setProperty('--rong','300px');q.phuong_an.forEach((s,k)=>{const e=el('div');e.append(el('b','','ABCD'[k]+'. '));p.append(cong(e,s))});h.append(p);giai(h,q.loi_giai,q.dap_an+'.')});
+phan(1,d.phan2,(q,j,h)=>{chu(h,q.cau,'Câu '+(j+1)+'.');q.y.forEach((y,k)=>{chu(h,y.noi_dung,'abcd'[k]+')');giai(h,y.loi_giai,y.dung?'Đúng.':'Sai.')})});
+phan(2,d.phan3,(q,j,h)=>{chu(h,q.cau,'Câu '+(j+1)+'.');giai(h,'Đáp số: '+q.dap_so+'\n'+q.loi_giai)});
+phan(3,d.phan4,(q,j,h)=>{chu(h,q.cau,'Câu '+(j+1)+' ('+String(q.diem).replace('.',',')+' điểm).');giai(h,q.loi_giai)})}
+function hienSoat(s,dangSoat){const o=$('soat');o.className='';o.replaceChildren();const p=el('p');o.append(p);o.hidden=s===undefined&&!dangSoat;
+if(dangSoat)p.textContent='AI đang giải lại từng câu để soát đáp án, chờ thêm 1 đến 2 phút. Đề đã tải được, nhưng nên chờ kết quả soát.';
+else if(s===null)p.textContent='Lần này AI chưa soát xong đáp án. Thầy cô tự kiểm từng câu trước khi dùng.';
+else if(s&&!s.length)p.textContent='AI giải lại và không thấy chỗ lệch. AI vẫn có thể sai, thầy cô đọc lại trước khi dùng.';
+else if(s){o.className='lech';p.append(el('b','','Có '+s.length+' chỗ cần thầy cô xem lại:'));const u=el('ul');for(const l of s)u.append(cong(el('li'),'Phần '+l.phan+(l.cau?', câu '+l.cau:'')+': '+l.van_de));o.append(u)}}
+function mo(d,dangSoat){dang=d;$('xem').hidden=false;$('ten').textContent=d.tieu_de;$('pv2').textContent='Phạm vi: '+d.phamVi+'. '+LENH.cauTruc(d.loai,d.mon).ten+'.';$('m2').hidden=true;hienDe(d);hienSoat(d.soat,dangSoat);$('ten').focus({preventScroll:true});$('ten').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+const dong=(d,nut)=>{const l=el('li'),t=el('div');t.append(el('b','',d.tieu_de),el('small','',d.phamVi+'. '+LENH.cauTruc(d.loai,d.mon).ten+(d.luc?'. Tạo '+new Date(d.luc).toLocaleDateString('vi-VN'):'')+'.'));l.append(t);const n=el('span','nutt');n.style.margin=0;for(const[c,f]of nut){const b=el('button','phu',c);b.type='button';b.setAttribute('aria-label',c+': '+d.tieu_de);b.onclick=f;n.append(b)}l.append(n);return l};
+function veCuaToi(){const ds=doc();$('cua-toi').hidden=!ds.length;$('cua-toi').querySelector('ul').replaceChildren(...ds.map(d=>dong(d,[['Mở',()=>mo(d)],['Xoá',()=>{luuLai(doc().filter(x=>x.luc!==d.luc));veCuaToi()}]])))}
+const luuLai=ds=>{if(ds.length)luu(ds);else try{localStorage.removeItem(KHO)}catch{}};
+fetch('ngan-hang.json').then(r=>r.json()).then(ds=>{$('san').replaceChildren(...ds.map(d=>dong(d,[['Mở',()=>{mo(d);CM.gui('mở đề có sẵn',d.id)}]])))}).catch(()=>{$('san').textContent='Chưa tải được. Thầy cô mở lại trang.'});
+veCuaToi();
+
+const monTheoLop=()=>{const cu=$('mon').value,c=LENH.cap(+$('lop').value);$('mon').replaceChildren(...LENH.MON[c].map(m=>el('option','',m)));if(LENH.MON[c].includes(cu))$('mon').value=cu;const t=$('loai').querySelector('[value=thpt]');t.hidden=t.disabled=c==='thcs';if(c==='thcs'&&$('loai').value==='thpt')$('loai').value='cv7991'};
+$('lop').onchange=monTheoLop;monTheoLop();
+const yeuCau=()=>({lop:+$('lop').value,mon:$('mon').value,loai:$('loai').value,muc:$('muc').value,phamVi:$('pv').value});
+const chepLenh=async loiDau=>{const y=LENH.docYeuCau(yeuCau());if(!y){$('pv').reportValidity();return}const t=LENH.chep(y),m=$('msg');
+try{await navigator.clipboard.writeText(t);m.textContent=(loiDau||'')+'Đã chép câu lệnh. Dán vào ChatGPT, Gemini hoặc Claude.'}catch{CM.hienChu(t,m)}CM.gui('chép câu lệnh');CM.hoiXung(m)};
+$('chep').onclick=()=>chepLenh();
+$('f').onsubmit=async e=>{e.preventDefault();const y=LENH.docYeuCau(yeuCau()),m=$('msg');if(!y){m.textContent='Thầy cô ghi rõ phạm vi kiến thức giúp.';return}
+const go=$('go'),bd=Date.now();let d=null,xong=false;go.disabled=true;
+const dem=setInterval(()=>{if(!d)m.textContent='AI đang soạn đề, thường mất 1 đến 3 phút. Đã chạy '+Math.round((Date.now()-bd)/1000)+' giây.'},1000);m.textContent='AI đang soạn đề, thường mất 1 đến 3 phút.';
+const soat=s=>{xong=true;d.soat=s;const ds=doc(),k=ds.find(x=>x.luc===d.luc);if(k){k.soat=s;luu(ds)}veCuaToi();if(dang===d)hienSoat(s);m.textContent='Đề đã xong, nằm ngay bên dưới.'};
+const nhan=o=>{if(o.loi)throw Object.assign(new Error,{bao:o.loi});if(o.de){d={...o.de,luc:Date.now(),soat:null};luu([d,...doc()].slice(0,20));veCuaToi();mo(d,true);m.textContent='Đã có đề, AI đang soát lại đáp án.';CM.gui('tạo đề',d.mon+' '+d.lop+', '+d.loai);CM.hoiXung(m)}if('soat'in o)soat(o.soat)};
+try{const r=await fetch('/api/tao-de',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...y,may:CM.may()})});
+if(!r.ok){const l=(await r.json().catch(()=>({}))).loi;if(l==='chua-mo'){clearInterval(dem);m.textContent='Tạo đề ngay trên trang chưa mở. Thầy cô bấm nút chép câu lệnh ở trên, hoặc lấy đề có sẵn bên dưới.';return}throw Object.assign(new Error,{bao:l})}
+const rd=r.body.pipeThrough(new TextDecoderStream()).getReader();let b='';for(;;){const{done,value}=await rd.read();if(done)break;b+=value;const ds=b.split('\n');b=ds.pop();for(const l of ds)if(l)nhan(JSON.parse(l))}
+if(d&&!xong)soat(null);if(!d)throw new Error}
+catch(x){if(d){if(!xong)soat(null)}else m.textContent=x.bao||'Chưa kết nối được. Thầy cô kiểm tra mạng rồi thử lại.'}
+finally{clearInterval(dem);go.disabled=false}};
+
+const tai=(b,ten)=>{const a=el('a');a.href=URL.createObjectURL(b);a.download=ten;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);$('m2').hidden=false;$('m2').textContent='Đã tải. Nếu mở link trong Zalo hay Facebook mà không thấy file, thầy cô mở trang bằng Chrome hoặc Safari.';CM.gui('tải đề',dang.mon+' '+dang.lop);CM.hoiXung($('m2'))};
+const tenFile=l=>(l+' '+dang.tieu_de.replace('Đề kiểm tra','').trim()+'.docx').replace(/[\\/:*?"<>|]/g,'');
+$('t1').onclick=()=>tai(WORD.de(dang,LENH.cauTruc(dang.loai,dang.mon)),tenFile('Đề'));
+$('t2').onclick=()=>tai(WORD.dapAn(dang,LENH.cauTruc(dang.loai,dang.mon)),tenFile('Đáp án'));
+$('hien').onclick=()=>{const a=$('de').classList.toggle('an');$('hien').setAttribute('aria-pressed',!a);$('hien').textContent=a?'Hiện đáp án':'Ẩn đáp án'};
+CM.noiGopY($('gop'),$('m3'),()=>[['Dùng được ngay','g1'],['Câu sai','g2'],['Cần thêm','g3'],['Giá sẽ trả','g4']].filter(([,b])=>$(b).value.trim()).map(([a,b])=>a+': '+$(b).value.trim()).join('\n'));
+}</script></body></html>

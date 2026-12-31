@@ -1,0 +1,780 @@
+[
+ {
+  "id": "toan12-ck1",
+  "lop": 12,
+  "mon": "Toán",
+  "loai": "cv7991",
+  "muc": "chuan",
+  "phamVi": "Ứng dụng đạo hàm để khảo sát hàm số; vectơ và hệ trục toạ độ trong không gian",
+  "tieu_de": "Đề kiểm tra Toán 12",
+  "phan1": [
+   {
+    "cau": "Hàm số $y=x^3-3x+2$ đồng biến trên khoảng nào dưới đây?",
+    "phuong_an": [
+     "$(-1;1)$",
+     "$(1;+\\infty)$",
+     "$(-\\infty;1)$",
+     "$(-2;0)$"
+    ],
+    "loi_giai": "$y'=3x^2-3>0$ khi $x<-1$ hoặc $x>1$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Giá trị cực đại của hàm số $y=x^3-3x+2$ bằng",
+    "phuong_an": [
+     "$4$",
+     "$0$",
+     "$-1$",
+     "$1$"
+    ],
+    "loi_giai": "$y'=0$ tại $x=\\pm1$; hàm số đạt cực đại tại $x=-1$ và $y(-1)=-1+3+2=4$.",
+    "dap_an": "A",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Giá trị lớn nhất của hàm số $f(x)=x^3-3x$ trên đoạn $[0;2]$ bằng",
+    "phuong_an": [
+     "$0$",
+     "$-2$",
+     "$2$",
+     "$4$"
+    ],
+    "loi_giai": "$f(0)=0$, $f(1)=-2$, $f(2)=2$ nên giá trị lớn nhất bằng $2$.",
+    "dap_an": "C",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Tiệm cận ngang của đồ thị hàm số $y=\\dfrac{2x+1}{x-1}$ là đường thẳng",
+    "phuong_an": [
+     "$x=1$",
+     "$y=1$",
+     "$y=-1$",
+     "$y=2$"
+    ],
+    "loi_giai": "$\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{2x+1}{x-1}=2$.",
+    "dap_an": "D",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Tiệm cận xiên của đồ thị hàm số $y=x+1+\\dfrac{3}{x-2}$ là đường thẳng",
+    "phuong_an": [
+     "$y=x-2$",
+     "$y=x+1$",
+     "$y=x+3$",
+     "$y=x$"
+    ],
+    "loi_giai": "$y-(x+1)=\\dfrac{3}{x-2}\\to 0$ khi $x\\to\\pm\\infty$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Trong không gian $Oxyz$, cho $\\vec{a}=(1;2;-1)$ và $\\vec{b}=(2;0;3)$. Toạ độ của vectơ $\\vec{a}+\\vec{b}$ là",
+    "phuong_an": [
+     "$(3;2;2)$",
+     "$(3;2;4)$",
+     "$(-1;2;-4)$",
+     "$(2;0;-3)$"
+    ],
+    "loi_giai": "Cộng từng toạ độ: $(1+2;\\,2+0;\\,-1+3)=(3;2;2)$.",
+    "dap_an": "A",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Trong không gian $Oxyz$, cho $A(1;0;2)$ và $B(3;-2;4)$. Toạ độ trung điểm của đoạn thẳng $AB$ là",
+    "phuong_an": [
+     "$(4;-2;6)$",
+     "$(1;-1;1)$",
+     "$(2;-1;3)$",
+     "$(2;-2;2)$"
+    ],
+    "loi_giai": "Trung điểm có toạ độ $\\left(\\dfrac{1+3}{2};\\dfrac{0-2}{2};\\dfrac{2+4}{2}\\right)=(2;-1;3)$.",
+    "dap_an": "C",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Trong không gian $Oxyz$, cho $\\vec{a}=(1;2;-1)$ và $\\vec{b}=(2;0;3)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng",
+    "phuong_an": [
+     "$5$",
+     "$1$",
+     "$-5$",
+     "$-1$"
+    ],
+    "loi_giai": "$\\vec{a}\\cdot\\vec{b}=1\\cdot2+2\\cdot0+(-1)\\cdot3=-1$.",
+    "dap_an": "D",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Cho hình hộp $ABCD.A'B'C'D'$. Vectơ $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}$ bằng",
+    "phuong_an": [
+     "$\\overrightarrow{AC}$",
+     "$\\overrightarrow{AC'}$",
+     "$\\overrightarrow{AB'}$",
+     "$\\overrightarrow{BD'}$"
+    ],
+    "loi_giai": "Theo quy tắc hình hộp, tổng ba vectơ cạnh cùng xuất phát từ $A$ bằng vectơ đường chéo $\\overrightarrow{AC'}$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Hàm số $y=\\dfrac{x-1}{x+1}$ có tính chất nào sau đây?",
+    "phuong_an": [
+     "Đồng biến trên từng khoảng xác định",
+     "Nghịch biến trên từng khoảng xác định",
+     "Có đúng một điểm cực trị",
+     "Có đúng hai điểm cực trị"
+    ],
+    "loi_giai": "$y'=\\dfrac{2}{(x+1)^2}>0$ với mọi $x\\ne-1$.",
+    "dap_an": "A",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Trong không gian $Oxyz$, độ dài đoạn thẳng nối $M(1;2;3)$ và $N(3;4;4)$ bằng",
+    "phuong_an": [
+     "$9$",
+     "$\\sqrt{5}$",
+     "$3$",
+     "$5$"
+    ],
+    "loi_giai": "$MN=\\sqrt{2^2+2^2+1^2}=3$.",
+    "dap_an": "C",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Số điểm cực trị của hàm số $y=x^4-2x^2+3$ là",
+    "phuong_an": [
+     "$0$",
+     "$1$",
+     "$2$",
+     "$3$"
+    ],
+    "loi_giai": "$y'=4x(x^2-1)$ đổi dấu tại ba điểm $x=-1$, $x=0$, $x=1$.",
+    "dap_an": "D",
+    "muc": "Hiểu"
+   }
+  ],
+  "phan2": [
+   {
+    "cau": "Cho hàm số $f(x)=x^3-3x^2+1$.",
+    "muc": "Hiểu",
+    "y": [
+     {
+      "noi_dung": "$f'(x)=3x^2-6x$.",
+      "loi_giai": "Đạo hàm từng hạng tử.",
+      "dung": true
+     },
+     {
+      "noi_dung": "Hàm số đạt cực đại tại $x=2$.",
+      "loi_giai": "$f'(x)=0$ tại $x=0$ và $x=2$; $f''(2)=6>0$ nên $x=2$ là điểm cực tiểu.",
+      "dung": false
+     },
+     {
+      "noi_dung": "Giá trị nhỏ nhất của $f(x)$ trên đoạn $[0;3]$ bằng $-3$.",
+      "loi_giai": "$f(0)=1$, $f(2)=-3$, $f(3)=1$.",
+      "dung": true
+     },
+     {
+      "noi_dung": "Phương trình $f(x)=m$ có ba nghiệm phân biệt khi và chỉ khi $-3<m<1$.",
+      "loi_giai": "Giá trị cực đại bằng $1$, giá trị cực tiểu bằng $-3$, đường thẳng $y=m$ phải nằm giữa hai giá trị này.",
+      "dung": true
+     }
+    ]
+   },
+   {
+    "cau": "Trong không gian $Oxyz$, cho ba điểm $A(1;0;0)$, $B(0;2;0)$, $C(0;0;2)$.",
+    "muc": "Hiểu",
+    "y": [
+     {
+      "noi_dung": "$\\overrightarrow{AB}=(-1;2;0)$.",
+      "loi_giai": "Lấy toạ độ $B$ trừ toạ độ $A$.",
+      "dung": true
+     },
+     {
+      "noi_dung": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0$.",
+      "loi_giai": "$\\overrightarrow{AC}=(-1;0;2)$ nên $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=1$.",
+      "dung": false
+     },
+     {
+      "noi_dung": "Tam giác $ABC$ cân tại $A$.",
+      "loi_giai": "$AB=AC=\\sqrt5$.",
+      "dung": true
+     },
+     {
+      "noi_dung": "$\\cos\\widehat{BAC}=\\dfrac{1}{5}$.",
+      "loi_giai": "$\\cos\\widehat{BAC}=\\dfrac{1}{\\sqrt5\\cdot\\sqrt5}=\\dfrac15$.",
+      "dung": true
+     }
+    ]
+   }
+  ],
+  "phan3": [
+   {
+    "cau": "Một vật chuyển động theo quy luật $s(t)=-t^3+6t^2+2t$ ($s$ tính bằng mét, $t\\ge0$ tính bằng giây). Vận tốc lớn nhất của vật bằng bao nhiêu m/s?",
+    "loi_giai": "$v(t)=-3t^2+12t+2$ đạt giá trị lớn nhất tại $t=2$, $v(2)=14$.",
+    "dap_so": "14",
+    "muc": "Vận dụng"
+   },
+   {
+    "cau": "Từ một tấm tôn hình vuông cạnh $12$ dm, người ta cắt ở bốn góc bốn hình vuông bằng nhau rồi gập lại thành một hộp không nắp. Thể tích lớn nhất của hộp bằng bao nhiêu $\\mathrm{dm^3}$?",
+    "loi_giai": "$V=x(12-2x)^2$ với $0<x<6$; $V'=(12-2x)(12-6x)=0$ tại $x=2$, $V(2)=2\\cdot8^2=128$.",
+    "dap_so": "128",
+    "muc": "Vận dụng"
+   },
+   {
+    "cau": "Trong không gian $Oxyz$, cho $\\vec{u}=(1;m;2)$ và $\\vec{v}=(4;-3;1)$. Tìm $m$ để hai vectơ vuông góc với nhau.",
+    "loi_giai": "$\\vec{u}\\cdot\\vec{v}=4-3m+2=0$ nên $m=2$.",
+    "dap_so": "2",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Hàm số $y=\\dfrac{x^2-x+4}{x-1}$ có giá trị cực tiểu bằng bao nhiêu?",
+    "loi_giai": "$y=x+\\dfrac{4}{x-1}$, $y'=1-\\dfrac{4}{(x-1)^2}=0$ tại $x=3$ và $x=-1$; điểm cực tiểu là $x=3$, $y(3)=5$.",
+    "dap_so": "5",
+    "muc": "Hiểu"
+   }
+  ],
+  "phan4": [
+   {
+    "cau": "Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y=\\dfrac{x-1}{x+1}$.",
+    "loi_giai": "Tập xác định $\\mathbb{R}\\setminus\\{-1\\}$; $y'=\\dfrac{2}{(x+1)^2}>0$, hàm số đồng biến trên $(-\\infty;-1)$ và $(-1;+\\infty)$ (0,5 điểm).\nTiệm cận đứng $x=-1$, tiệm cận ngang $y=1$ (0,25 điểm).\nVẽ đúng đồ thị đi qua $(1;0)$ và $(0;-1)$ (0,25 điểm).",
+    "diem": 1,
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Tìm tất cả các giá trị của $m$ để hàm số $y=x^3-3mx^2+3x$ đồng biến trên $\\mathbb{R}$.",
+    "loi_giai": "$y'=3x^2-6mx+3$ (0,25 điểm).\nHàm số đồng biến trên $\\mathbb{R}$ khi và chỉ khi $y'\\ge0$ với mọi $x$, tức là $\\Delta'=9m^2-9\\le0$ (0,5 điểm).\nVậy $-1\\le m\\le1$ (0,25 điểm).",
+    "diem": 1,
+    "muc": "Vận dụng"
+   },
+   {
+    "cau": "Trong không gian $Oxyz$, cho $A(1;2;0)$ và $B(3;0;4)$. Tìm điểm $M$ trên trục $Oz$ cách đều $A$ và $B$.",
+    "loi_giai": "Gọi $M(0;0;z)$. $MA^2=1+4+z^2=5+z^2$ và $MB^2=9+(4-z)^2$ (0,5 điểm).\n$MA=MB$ khi $5+z^2=25-8z+z^2$, suy ra $z=\\dfrac52$ (0,25 điểm).\nVậy $M\\left(0;0;\\dfrac52\\right)$ (0,25 điểm).",
+    "diem": 1,
+    "muc": "Vận dụng"
+   }
+  ]
+ },
+ {
+  "id": "toan9-hk1",
+  "lop": 9,
+  "mon": "Toán",
+  "loai": "cv7991",
+  "muc": "chuan",
+  "phamVi": "Hệ hai phương trình bậc nhất hai ẩn; bất phương trình bậc nhất một ẩn; căn thức; tỉ số lượng giác của góc nhọn; đường tròn",
+  "tieu_de": "Đề kiểm tra Toán 9",
+  "phan1": [
+   {
+    "cau": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn?",
+    "phuong_an": [
+     "$x^2+y=3$",
+     "$2x-3y=5$",
+     "$xy=4$",
+     "$\\dfrac{1}{x}+y=2$"
+    ],
+    "loi_giai": "Phương trình có dạng $ax+by=c$ với $a$, $b$ không đồng thời bằng $0$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Cặp số nào sau đây là nghiệm của hệ phương trình $\\begin{cases}x+y=5\\\\x-y=1\\end{cases}$?",
+    "phuong_an": [
+     "$(2;3)$",
+     "$(4;1)$",
+     "$(3;2)$",
+     "$(1;4)$"
+    ],
+    "loi_giai": "Cộng hai phương trình được $2x=6$, nên $x=3$ và $y=2$.",
+    "dap_an": "C",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Nghiệm của bất phương trình $3x-6>0$ là",
+    "phuong_an": [
+     "$x>2$",
+     "$x<2$",
+     "$x>-2$",
+     "$x\\ge2$"
+    ],
+    "loi_giai": "$3x>6$ nên $x>2$.",
+    "dap_an": "A",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Căn bậc hai số học của $49$ là",
+    "phuong_an": [
+     "$-7$",
+     "$24{,}5$",
+     "$98$",
+     "$7$"
+    ],
+    "loi_giai": "$7\\ge0$ và $7^2=49$.",
+    "dap_an": "D",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Điều kiện xác định của biểu thức $\\sqrt{x-3}$ là",
+    "phuong_an": [
+     "$x>3$",
+     "$x\\ge3$",
+     "$x\\le3$",
+     "$x\\ne3$"
+    ],
+    "loi_giai": "Biểu thức dưới dấu căn không âm: $x-3\\ge0$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Giá trị của $\\sqrt[3]{-8}$ bằng",
+    "phuong_an": [
+     "$2$",
+     "$4$",
+     "$-2$",
+     "$-4$"
+    ],
+    "loi_giai": "$(-2)^3=-8$.",
+    "dap_an": "C",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Cho tam giác $ABC$ vuông tại $A$ có $AB=3$, $AC=4$. Giá trị của $\\sin B$ bằng",
+    "phuong_an": [
+     "$\\dfrac45$",
+     "$\\dfrac35$",
+     "$\\dfrac34$",
+     "$\\dfrac43$"
+    ],
+    "loi_giai": "$BC=5$ và $\\sin B=\\dfrac{AC}{BC}=\\dfrac45$.",
+    "dap_an": "A",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Giá trị của $\\tan45^\\circ$ bằng",
+    "phuong_an": [
+     "$\\dfrac{\\sqrt2}{2}$",
+     "$0$",
+     "$\\sqrt3$",
+     "$1$"
+    ],
+    "loi_giai": "Giá trị lượng giác của góc đặc biệt.",
+    "dap_an": "D",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Cho đường tròn $(O;5\\text{ cm})$ và đường thẳng $d$ cách $O$ một khoảng $5$ cm. Số điểm chung của $d$ và đường tròn là",
+    "phuong_an": [
+     "$0$",
+     "$1$",
+     "$2$",
+     "$3$"
+    ],
+    "loi_giai": "Khoảng cách từ tâm bằng bán kính nên đường thẳng tiếp xúc với đường tròn.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Rút gọn $\\sqrt{50}-\\sqrt{18}$ được kết quả",
+    "phuong_an": [
+     "$\\sqrt{32}$",
+     "$8\\sqrt2$",
+     "$2\\sqrt2$",
+     "$2$"
+    ],
+    "loi_giai": "$\\sqrt{50}-\\sqrt{18}=5\\sqrt2-3\\sqrt2=2\\sqrt2$.",
+    "dap_an": "C",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Với $a<0$, biểu thức $\\sqrt{9a^2}$ bằng",
+    "phuong_an": [
+     "$-3a$",
+     "$3a$",
+     "$9a$",
+     "$-9a$"
+    ],
+    "loi_giai": "$\\sqrt{9a^2}=3|a|=-3a$ vì $a<0$.",
+    "dap_an": "A",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Góc nội tiếp chắn nửa đường tròn có số đo bằng",
+    "phuong_an": [
+     "$45^\\circ$",
+     "$60^\\circ$",
+     "$180^\\circ$",
+     "$90^\\circ$"
+    ],
+    "loi_giai": "Góc nội tiếp bằng nửa số đo cung bị chắn: $180^\\circ:2=90^\\circ$.",
+    "dap_an": "D",
+    "muc": "Biết"
+   }
+  ],
+  "phan2": [
+   {
+    "cau": "Cho biểu thức $P=\\dfrac{\\sqrt{x}}{\\sqrt{x}-2}-\\dfrac{4}{x-2\\sqrt{x}}$ với $x>0$, $x\\ne4$.",
+    "muc": "Hiểu",
+    "y": [
+     {
+      "noi_dung": "$x-2\\sqrt{x}=\\sqrt{x}(\\sqrt{x}-2)$.",
+      "loi_giai": "Đặt $\\sqrt{x}$ làm nhân tử chung.",
+      "dung": true
+     },
+     {
+      "noi_dung": "$P=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}}$.",
+      "loi_giai": "$P=\\dfrac{x-4}{\\sqrt{x}(\\sqrt{x}-2)}=\\dfrac{\\sqrt{x}+2}{\\sqrt{x}}$.",
+      "dung": true
+     },
+     {
+      "noi_dung": "Khi $x=16$ thì $P=\\dfrac32$.",
+      "loi_giai": "$P=\\dfrac{4+2}{4}=\\dfrac32$.",
+      "dung": true
+     },
+     {
+      "noi_dung": "Có giá trị của $x$ để $P<1$.",
+      "loi_giai": "$P=1+\\dfrac{2}{\\sqrt{x}}>1$ với mọi $x$ thoả mãn điều kiện.",
+      "dung": false
+     }
+    ]
+   },
+   {
+    "cau": "Cho đường tròn $(O;6\\text{ cm})$ và điểm $M$ với $OM=10$ cm. Kẻ hai tiếp tuyến $MA$, $MB$ với đường tròn ($A$, $B$ là tiếp điểm).",
+    "muc": "Hiểu",
+    "y": [
+     {
+      "noi_dung": "Tam giác $OAM$ vuông tại $A$.",
+      "loi_giai": "Tiếp tuyến vuông góc với bán kính đi qua tiếp điểm.",
+      "dung": true
+     },
+     {
+      "noi_dung": "$MA=8$ cm.",
+      "loi_giai": "$MA=\\sqrt{10^2-6^2}=8$ cm.",
+      "dung": true
+     },
+     {
+      "noi_dung": "$MB>MA$.",
+      "loi_giai": "Hai tiếp tuyến cắt nhau tại $M$ nên $MA=MB$.",
+      "dung": false
+     },
+     {
+      "noi_dung": "$AB=9{,}6$ cm.",
+      "loi_giai": "Gọi $H$ là giao điểm của $AB$ và $OM$, $AH=\\dfrac{OA\\cdot MA}{OM}=\\dfrac{6\\cdot8}{10}=4{,}8$ cm nên $AB=9{,}6$ cm.",
+      "dung": true
+     }
+    ]
+   }
+  ],
+  "phan3": [
+   {
+    "cau": "Mua $2$ quyển vở và $3$ cây bút hết $36$ nghìn đồng; mua $4$ quyển vở và $1$ cây bút hết $42$ nghìn đồng. Giá một quyển vở là bao nhiêu nghìn đồng?",
+    "loi_giai": "$\\begin{cases}2x+3y=36\\\\4x+y=42\\end{cases}$ cho $x=9$, $y=6$.",
+    "dap_so": "9",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Tìm số nguyên $x$ lớn nhất thoả mãn $5x-3<2x+10$.",
+    "loi_giai": "$3x<13$ nên $x<\\dfrac{13}{3}\\approx4{,}33$; số nguyên lớn nhất là $4$.",
+    "dap_so": "4",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Một chiếc thang dài $4$ m tựa vào tường và tạo với mặt đất góc $60^\\circ$. Chân thang cách tường bao nhiêu mét?",
+    "loi_giai": "Khoảng cách bằng $4\\cdot\\cos60^\\circ=2$ m.",
+    "dap_so": "2",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Giải phương trình $\\sqrt{2x+1}=5$.",
+    "loi_giai": "$2x+1=25$ nên $x=12$.",
+    "dap_so": "12",
+    "muc": "Hiểu"
+   }
+  ],
+  "phan4": [
+   {
+    "cau": "Giải hệ phương trình $\\begin{cases}3x+2y=7\\\\x-2y=5\\end{cases}$.",
+    "loi_giai": "Cộng hai phương trình được $4x=12$, suy ra $x=3$ (0,5 điểm).\nThay vào được $y=-1$. Nghiệm của hệ là $(3;-1)$ (0,25 điểm).",
+    "diem": 0.75,
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Hai vòi nước cùng chảy vào một bể cạn thì đầy bể sau $6$ giờ. Nếu vòi thứ nhất chảy trong $2$ giờ rồi khoá lại, vòi thứ hai chảy tiếp trong $3$ giờ thì được $\\dfrac25$ bể. Hỏi mỗi vòi chảy một mình thì bao lâu đầy bể?",
+    "loi_giai": "Gọi $x$, $y$ là phần bể mỗi vòi chảy được trong 1 giờ ($x,y>0$). Ta có hệ $\\begin{cases}x+y=\\dfrac16\\\\2x+3y=\\dfrac25\\end{cases}$ (0,5 điểm).\nGiải được $y=\\dfrac25-\\dfrac13=\\dfrac1{15}$ và $x=\\dfrac16-\\dfrac1{15}=\\dfrac1{10}$ (0,25 điểm).\nVòi thứ nhất chảy một mình 10 giờ đầy bể, vòi thứ hai 15 giờ (0,25 điểm).",
+    "diem": 1,
+    "muc": "Vận dụng"
+   },
+   {
+    "cau": "Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$, $BH=4$ cm, $CH=9$ cm.\na) Tính $AH$ và số đo góc $B$ (làm tròn đến độ).\nb) Chứng minh $BC$ là tiếp tuyến của đường tròn $(A;AH)$.",
+    "loi_giai": "a) Hai tam giác vuông $HBA$ và $HAC$ đồng dạng nên $AH^2=BH\\cdot CH=36$, $AH=6$ cm (0,5 điểm).\n$\\tan B=\\dfrac{AH}{BH}=\\dfrac64=1{,}5$ nên $\\widehat{B}\\approx56^\\circ$ (0,25 điểm).\nb) $H$ thuộc đường tròn $(A;AH)$ và $BC\\perp AH$ tại $H$ (0,25 điểm).\nVậy $BC$ là tiếp tuyến của đường tròn tại $H$ (0,25 điểm).",
+    "diem": 1.25,
+    "muc": "Vận dụng"
+   }
+  ]
+ },
+ {
+  "id": "toan8-15p",
+  "lop": 8,
+  "mon": "Toán",
+  "loai": "ngan",
+  "muc": "chuan",
+  "phamVi": "Hằng đẳng thức đáng nhớ; phân tích đa thức thành nhân tử",
+  "tieu_de": "Đề kiểm tra 15 phút Toán 8",
+  "phan1": [
+   {
+    "cau": "Khai triển $(x+3)^2$ được kết quả",
+    "phuong_an": [
+     "$x^2+9$",
+     "$x^2+6x+9$",
+     "$x^2+3x+9$",
+     "$x^2-6x+9$"
+    ],
+    "loi_giai": "$(x+3)^2=x^2+2\\cdot x\\cdot3+3^2$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Biểu thức $x^2-16$ bằng",
+    "phuong_an": [
+     "$(x-4)^2$",
+     "$(x-16)(x+16)$",
+     "$(x-8)(x+8)$",
+     "$(x-4)(x+4)$"
+    ],
+    "loi_giai": "Hiệu hai bình phương: $x^2-4^2=(x-4)(x+4)$.",
+    "dap_an": "D",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Khai triển $(2x-1)^2$ được kết quả",
+    "phuong_an": [
+     "$4x^2-4x+1$",
+     "$2x^2-4x+1$",
+     "$4x^2-2x+1$",
+     "$4x^2-1$"
+    ],
+    "loi_giai": "$(2x)^2-2\\cdot2x\\cdot1+1^2=4x^2-4x+1$.",
+    "dap_an": "A",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Biểu thức $x^3+8$ bằng",
+    "phuong_an": [
+     "$(x+2)^3$",
+     "$(x+2)(x^2+2x+4)$",
+     "$(x+2)(x^2-2x+4)$",
+     "$(x-2)(x^2+2x+4)$"
+    ],
+    "loi_giai": "Tổng hai lập phương: $x^3+2^3=(x+2)(x^2-2x+4)$.",
+    "dap_an": "C",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Phân tích $5x^2-10x$ thành nhân tử được",
+    "phuong_an": [
+     "$5(x^2-10x)$",
+     "$5x(x-2)$",
+     "$5x(x-10)$",
+     "$x(5x+10)$"
+    ],
+    "loi_giai": "Nhân tử chung là $5x$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Giá trị của $101^2-99^2$ bằng",
+    "phuong_an": [
+     "$400$",
+     "$200$",
+     "$4$",
+     "$40\\,000$"
+    ],
+    "loi_giai": "$(101-99)(101+99)=2\\cdot200=400$.",
+    "dap_an": "A",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Phân tích $x^2-6x+9$ thành nhân tử được",
+    "phuong_an": [
+     "$(x+3)^2$",
+     "$(x-3)(x+3)$",
+     "$(x-9)^2$",
+     "$(x-3)^2$"
+    ],
+    "loi_giai": "$x^2-2\\cdot x\\cdot3+3^2=(x-3)^2$.",
+    "dap_an": "D",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Phân tích $x^2-xy+3x-3y$ thành nhân tử được",
+    "phuong_an": [
+     "$(x+y)(x-3)$",
+     "$(x-y)(x-3)$",
+     "$(x-y)(x+3)$",
+     "$(x+y)(x+3)$"
+    ],
+    "loi_giai": "$x(x-y)+3(x-y)=(x-y)(x+3)$.",
+    "dap_an": "C",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Biết $x+y=5$ và $xy=6$. Giá trị của $x^2+y^2$ bằng",
+    "phuong_an": [
+     "$13$",
+     "$25$",
+     "$19$",
+     "$37$"
+    ],
+    "loi_giai": "$x^2+y^2=(x+y)^2-2xy=25-12=13$.",
+    "dap_an": "A",
+    "muc": "Vận dụng"
+   },
+   {
+    "cau": "Giá trị nhỏ nhất của biểu thức $x^2-4x+7$ bằng",
+    "phuong_an": [
+     "$7$",
+     "$2$",
+     "$4$",
+     "$3$"
+    ],
+    "loi_giai": "$x^2-4x+7=(x-2)^2+3\\ge3$, dấu bằng xảy ra khi $x=2$.",
+    "dap_an": "D",
+    "muc": "Vận dụng"
+   }
+  ],
+  "phan2": [],
+  "phan3": [],
+  "phan4": []
+ },
+ {
+  "id": "li10-15p",
+  "lop": 10,
+  "mon": "Vật lí",
+  "loai": "ngan",
+  "muc": "chuan",
+  "phamVi": "Chuyển động thẳng biến đổi đều; rơi tự do; ba định luật Newton",
+  "tieu_de": "Đề kiểm tra 15 phút Vật lí 10",
+  "phan1": [
+   {
+    "cau": "Đơn vị của gia tốc trong hệ SI là",
+    "phuong_an": [
+     "$\\mathrm{m/s}$",
+     "$\\mathrm{m\\cdot s}$",
+     "$\\mathrm{m/s^2}$",
+     "$\\mathrm{N}$"
+    ],
+    "loi_giai": "Gia tốc bằng độ biến thiên vận tốc chia cho thời gian.",
+    "dap_an": "C",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Một xe đang chạy với vận tốc $5$ m/s thì tăng tốc đều với gia tốc $2\\ \\mathrm{m/s^2}$. Vận tốc của xe sau $4$ s là",
+    "phuong_an": [
+     "$13$ m/s",
+     "$8$ m/s",
+     "$10$ m/s",
+     "$28$ m/s"
+    ],
+    "loi_giai": "$v=v_0+at=5+2\\cdot4=13$ m/s.",
+    "dap_an": "A",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Theo định luật II Newton, khi khối lượng không đổi, gia tốc của vật",
+    "phuong_an": [
+     "tỉ lệ nghịch với hợp lực",
+     "tỉ lệ thuận với hợp lực",
+     "không phụ thuộc hợp lực",
+     "luôn bằng gia tốc rơi tự do"
+    ],
+    "loi_giai": "$\\vec{a}=\\dfrac{\\vec{F}}{m}$.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Lực và phản lực theo định luật III Newton có đặc điểm nào sau đây?",
+    "phuong_an": [
+     "Cùng đặt vào một vật",
+     "Cùng chiều với nhau",
+     "Có độ lớn khác nhau",
+     "Đặt vào hai vật khác nhau"
+    ],
+    "loi_giai": "Lực và phản lực cùng giá, cùng độ lớn, ngược chiều và đặt vào hai vật khác nhau.",
+    "dap_an": "D",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Đại lượng đặc trưng cho mức quán tính của một vật là",
+    "phuong_an": [
+     "vận tốc",
+     "khối lượng",
+     "gia tốc",
+     "trọng lượng riêng"
+    ],
+    "loi_giai": "Khối lượng càng lớn thì vật càng khó thay đổi vận tốc.",
+    "dap_an": "B",
+    "muc": "Biết"
+   },
+   {
+    "cau": "Một vật rơi tự do từ độ cao $20$ m. Lấy $g=10\\ \\mathrm{m/s^2}$. Thời gian rơi là",
+    "phuong_an": [
+     "$2$ s",
+     "$4$ s",
+     "$1$ s",
+     "$\\sqrt2$ s"
+    ],
+    "loi_giai": "$t=\\sqrt{\\dfrac{2h}{g}}=\\sqrt{\\dfrac{40}{10}}=2$ s.",
+    "dap_an": "A",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Một vật khối lượng $2$ kg chịu hợp lực $10$ N. Gia tốc của vật là",
+    "phuong_an": [
+     "$20\\ \\mathrm{m/s^2}$",
+     "$0{,}2\\ \\mathrm{m/s^2}$",
+     "$12\\ \\mathrm{m/s^2}$",
+     "$5\\ \\mathrm{m/s^2}$"
+    ],
+    "loi_giai": "$a=\\dfrac{F}{m}=\\dfrac{10}{2}=5\\ \\mathrm{m/s^2}$.",
+    "dap_an": "D",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Một xe bắt đầu chuyển động nhanh dần đều từ trạng thái nghỉ với gia tốc $3\\ \\mathrm{m/s^2}$. Quãng đường xe đi được trong $4$ s đầu là",
+    "phuong_an": [
+     "$12$ m",
+     "$48$ m",
+     "$24$ m",
+     "$6$ m"
+    ],
+    "loi_giai": "$s=\\dfrac12at^2=\\dfrac12\\cdot3\\cdot16=24$ m.",
+    "dap_an": "C",
+    "muc": "Hiểu"
+   },
+   {
+    "cau": "Một ô tô đang chạy với vận tốc $20$ m/s thì hãm phanh, chuyển động chậm dần đều và dừng lại sau khi đi thêm $50$ m. Độ lớn gia tốc của ô tô là",
+    "phuong_an": [
+     "$2\\ \\mathrm{m/s^2}$",
+     "$0{,}4\\ \\mathrm{m/s^2}$",
+     "$8\\ \\mathrm{m/s^2}$",
+     "$4\\ \\mathrm{m/s^2}$"
+    ],
+    "loi_giai": "$|a|=\\dfrac{v_0^2}{2s}=\\dfrac{400}{100}=4\\ \\mathrm{m/s^2}$.",
+    "dap_an": "D",
+    "muc": "Vận dụng"
+   },
+   {
+    "cau": "Kéo một vật khối lượng $5$ kg trên mặt sàn nằm ngang bằng lực $30$ N theo phương ngang. Lực ma sát có độ lớn $10$ N. Gia tốc của vật là",
+    "phuong_an": [
+     "$6\\ \\mathrm{m/s^2}$",
+     "$8\\ \\mathrm{m/s^2}$",
+     "$4\\ \\mathrm{m/s^2}$",
+     "$2\\ \\mathrm{m/s^2}$"
+    ],
+    "loi_giai": "$a=\\dfrac{30-10}{5}=4\\ \\mathrm{m/s^2}$.",
+    "dap_an": "C",
+    "muc": "Vận dụng"
+   }
+  ],
+  "phan2": [],
+  "phan3": [],
+  "phan4": []
+ }
+]

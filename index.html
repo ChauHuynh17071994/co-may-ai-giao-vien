@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cô Mây – AI cho giáo viên</title>
-<link rel="canonical" href="https://co-may-ai-giao-vien.vercel.app/"><script>/* Link GitHub cũ từng gửi là trang học bạ */if(location.hostname.endsWith(".github.io"))location.replace("https://co-may-ai-giao-vien.vercel.app/hoc-ba/"+location.search+location.hash)</script><meta name="description" content="Hai công cụ miễn phí: viết nháp nhận xét học bạ và kiểm đề trước khi nộp. Dùng với ChatGPT, Gemini hoặc Claude."><meta property="og:title" content="Cô Mây – AI cho giáo viên"><meta property="og:description" content="Hai công cụ miễn phí: viết nháp nhận xét học bạ và kiểm đề trước khi nộp. Dùng với ChatGPT, Gemini hoặc Claude."><meta property="og:image" content="https://co-may-ai-giao-vien.vercel.app/anh.png"><meta property="og:url" content="https://co-may-ai-giao-vien.vercel.app/"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://co-may-ai-giao-vien.vercel.app/"><script>/* Link GitHub cũ từng gửi là trang học bạ */if(location.hostname.endsWith(".github.io"))location.replace("https://co-may-ai-giao-vien.vercel.app/hoc-ba/"+location.search+location.hash)</script><meta name="description" content="Ba công cụ miễn phí: viết nháp nhận xét học bạ, tạo đề kiểm tra và kiểm đề trước khi nộp."><meta property="og:title" content="Cô Mây – AI cho giáo viên"><meta property="og:description" content="Ba công cụ miễn phí: viết nháp nhận xét học bạ, tạo đề kiểm tra và kiểm đề trước khi nộp."><meta property="og:image" content="https://co-may-ai-giao-vien.vercel.app/anh.png"><meta property="og:url" content="https://co-may-ai-giao-vien.vercel.app/"><meta name="twitter:card" content="summary_large_image">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap');
 :root{color-scheme:light dark;--bg:light-dark(#fff,#191327);--ink:light-dark(#24183f,#efeafa);--vio:light-dark(#4b2a9b,#b9a2ff);--field:light-dark(#4b2a9b,#2f1d63);--line:light-dark(#d9cff2,#3a2f57);--red:light-dark(#c8202f,#ff8088);--soft:light-dark(#f4f0fc,#241b3a)}
@@ -14,17 +14,18 @@ a{color:var(--vio)}button,select,textarea{font:inherit}button{min-height:48px;pa
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .top{background:var(--field);color:#fff}.top p{color:#e8defe}
-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .vo{display:flex;flex-direction:column;align-items:flex-start;color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:16px 16px;border-radius:6px;padding:24px 24px 24px 48px;position:relative;box-shadow:10px 12px 0 #0003;text-decoration:none}
 .vo::before{content:"";position:absolute;left:30px;top:0;bottom:0;border-left:2px solid var(--red)}
 .vo h2,.vo p{background:var(--bg)}.vo h2{margin-bottom:8px}.top .vo p{color:var(--ink)}.top .vo .ai{font-size:14px;font-weight:600;color:var(--vio);margin-bottom:8px}
 .nut{margin-top:auto;background:var(--red);color:light-dark(#fff,#24080b);border-radius:8px;padding:12px 22px;font-weight:600}.vo:hover .nut{text-decoration:underline}.vo:focus-visible{outline-color:#fff}
-@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);gap:28px}.vo{padding-right:16px}}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);gap:28px}.vo{padding-right:16px}}
 </style></head><body data-trang="trang-dau">
 <div class="band top"><div class="in"><h1>Cô Mây – AI cho giáo viên</h1>
-<p style="margin-bottom:32px">Hai công cụ miễn phí, dùng với ChatGPT, Gemini hoặc Claude. Không cần cài gì.</p>
+<p style="margin-bottom:32px">Ba công cụ miễn phí cho giáo viên. Không cần cài gì.</p>
 <main>
 <a class="vo" href="hoc-ba/"><p class="ai">Giáo viên tiểu học</p><h2>Viết nhận xét học bạ</h2><p>Nói hoặc gõ vài ý cho mỗi em, AI viết nháp nhận xét theo Thông tư 27.</p><span class="nut">Viết nhận xét</span></a>
+<a class="vo" href="tao-de/"><p class="ai">Giáo viên THCS, THPT</p><h2>Tạo đề kiểm tra</h2><p>Chọn lớp, môn, phạm vi. AI soạn đề có đáp án, giải lại để soát, tải về Word. Có sẵn ngân hàng đề. Bản thử.</p><span class="nut">Tạo đề</span></a>
 <a class="vo" href="kiem-de/"><p class="ai">Giáo viên THCS, THPT</p><h2>Kiểm đề trước khi nộp</h2><p>AI giải lại từng câu, chỉ ra đáp án sai, câu có hai đáp án, câu ngoài phạm vi. Bản thử, hợp nhất với Toán.</p><span class="nut">Kiểm đề</span></a>
 </main></div></div>
 <footer class="band"><div class="in"><p><b>Đừng ghi tên học sinh.</b> AI có thể viết sai, thầy cô xem lại trước khi dùng. Đây không phải công cụ của Bộ Giáo dục và Đào tạo. Trang chỉ đếm lượt xem và lượt bấm nút bằng một mã ngẫu nhiên, kèm loại máy, tỉnh thành ước lượng và nơi bấm link; không lưu địa chỉ IP.</p><p style="margin:0">Kênh YouTube <a href="https://www.youtube.com/@comay.aigiaovien">Cô Mây – AI cho giáo viên</a>.</p></div></footer>
